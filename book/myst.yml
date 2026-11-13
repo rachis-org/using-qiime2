@@ -50,6 +50,6 @@ site:
   options:
     folders: true
     favicon: _static/favicon.ico
-    logo: _static/dwq2-light.png
-    logo_dark: _static/dwq2-dark.png
+    logo: _static/rachis-logo-lightmode.png
+    logo_dark: _static/rachis-logo-darkmode.png
     pretty_urls: false

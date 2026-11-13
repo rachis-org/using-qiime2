@@ -11,24 +11,11 @@ As the ecosystem of [distributions](xref:rachis-news-target#term-distribution) a
 
 :::{div}
 :class: col-gutter-right
-<!-- Can't see to get both of these classes working at the same time -->
-<!-- :class: dark:hidden -->
 
-```{image} _static/dwq2-light.png
+```{image} _static/rachis-stamp-adaptive.svg
 :height: 175px
 ```
 :::
-
-<!--
-:::{div}
-:class: col-gutter-right
-:class: hidden dark:block
-
-```{image} _static/dwq2-dark.png
-:height: 175px
-```
-:::
--->
 
 We know that you're interested in QIIME 2, MOSHPIT, and other `rachis`-based tools primarily for the latter - to achieve specific analysis goals related to microbiome data science - so we'll start by providing references to where you can find that information.
 Generally, the [rachis-library *Stacks*](https://library.rachis.org/docs) are the place to go to find links to all of the documentation sources.
