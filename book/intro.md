@@ -6,7 +6,7 @@
 
 :::{div}
 :class: col-body-left
-As the ecosystem of [distributions](xref:rachis-news-target#term-distribution) and [plugins](xref:rachis-news-target#term-plugin) continues to grow, it has become necessary to make a split in the documentation between general-purpose information that describes how to use `rachis` ([formerly known as the QIIME 2 Framework or Q2F](xref:rachis-news-target#q2f-transition)), and how to apply the tools that build on it to achieve your data analysis goals.
+As the ecosystem of [distributions](xref:rachis-news-target#term-distribution) and [plugins](xref:rachis-news-target#term-plugin) continues to grow, it has become necessary to make a split in the documentation between general-purpose information that describes how to use [`rachis`](xref:rachis-news-target#term-rachis) ([formerly known as the QIIME 2 Framework or Q2F](xref:rachis-news-target#q2f-transition)), and how to apply the tools that build on it to achieve your data analysis goals.
 :::
 
 :::{div}

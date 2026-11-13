@@ -1,7 +1,7 @@
 (pipeline-resumption)=
 # How to resume failed Pipeline runs
 
-If a [Pipeline](xref:rachis-news-target#term-pipeline) fails at some point during its execution, and you rerun it, `rachis` can attempt to reuse the results that were calculated by the `Pipeline` before it failed.
+If a [Pipeline](xref:rachis-news-target#term-pipeline) fails at some point during its execution, and you rerun it, [`rachis`](xref:rachis-news-target#term-rachis) can attempt to reuse the results that were calculated by the `Pipeline` before it failed.
 
 ## Pipeline resumption through the command line interface (CLI)
 

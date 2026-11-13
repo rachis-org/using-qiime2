@@ -3,7 +3,7 @@
 
 ## rachis-view
 
-`rachis` visualizations can be loaded at [rachis-view](https://view.rachis.org).
+[`rachis`](xref:rachis-news-target#term-rachis) visualizations can be loaded at [rachis-view](https://view.rachis.org).
 
 ```{admonition} Video
 [This video](https://t.co/eJbm03cnSa) on the QIIME 2 YouTube channel illustrates how to use rachis-view.

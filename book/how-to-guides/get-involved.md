@@ -39,7 +39,7 @@ When the new page goes live, [we'll provide instructions](https://github.com/rac
 
 ## Build a plugin
 
-If you're a developer and want to add functionality to the `rachis` ecosystem, consider creating a plugin.
+If you're a developer and want to add functionality to the [`rachis`](xref:rachis-news-target#term-rachis) ecosystem, consider creating a plugin.
 You can find detailed documentation in [*Developing with `rachis`*](https://develop.rachis.org) on [how to build a plugin](https://develop.rachis.org/en/latest/plugins/tutorials/intro.html), [how to have it listed on rachis-library](https://develop.rachis.org/en/latest/plugins/how-to-guides/distribute-on-library.html), [tips on how to publicize it](https://develop.rachis.org/en/latest/plugins/how-to-guides/publicize.html), and more.
 
 For the sake of efficiency, `rachis` functionality is intentionally decentralized.
@@ -62,7 +62,7 @@ Creating and sharing things that you find useful is a great way to get involved 
 Just be sure that what you're sharing is reliable, and be responsive to questions you get.
 
 ```{note}
-We're in the process of updating rachis-library to contain a catalog of documentation.
+We're in the process of updating [rachis-library](xref:rachis-news-target#term-rachis-library) to contain a catalog of documentation.
 When that functionality goes live, [we'll provide instructions](https://github.com/rachis-org/using-qiime2/issues/25) for adding your documentation to the catalog.
 ```
 

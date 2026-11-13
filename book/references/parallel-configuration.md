@@ -1,7 +1,7 @@
 (parallel-configuration)=
 # Parallel Pipeline configuration
 
-`rachis` provides formal support for parallel computing of [Pipelines](xref:rachis-news-target#term-pipeline) through [Parsl](https://parsl.readthedocs.io/en/stable/1-parsl-introduction.html>). Running a pipeline in parallel will build out a dependency graph of all of the [Actions](xref:rachis-news-target#term-action) in the pipeline and maximally parallelize the pipeline by running as many actions at the same time as possible. How much a pipeline will benefit from parallelization will vary greatly from pipeline to pipeline.
+[`rachis`](xref:rachis-news-target#term-rachis) provides formal support for parallel computing of [Pipelines](xref:rachis-news-target#term-pipeline) through [Parsl](https://parsl.readthedocs.io/en/stable/1-parsl-introduction.html>). Running a pipeline in parallel will build out a dependency graph of all of the [Actions](xref:rachis-news-target#term-action) in the pipeline and maximally parallelize the pipeline by running as many actions at the same time as possible. How much a pipeline will benefit from parallelization will vary greatly from pipeline to pipeline.
 
 ## Parsl configuration
 

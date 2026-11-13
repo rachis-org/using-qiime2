@@ -1,7 +1,7 @@
 (artifact-cache-tutorial)=
 # Using an Artifact Cache
 
-An artifact cache allows users to have finer control over where and how `rachis` [Results](xref:rachis-news-target#term-result) are stored on disk.
+An artifact cache allows users to have finer control over where and how [`rachis`](xref:rachis-news-target#term-rachis) [Results](xref:rachis-news-target#term-result) are stored on disk.
 
 Artifact caches serve two primary purposes:
 1. Providing the user with control over where `rachis` stores its working (temporary) files.
@@ -123,7 +123,7 @@ rachis tools cache-status --cache my-cache
 ````
 
 ````{tab-item} Python 3 API
-The `cache-status` command in rachis-cli (i.e., the command line interface equivalent of this command) is currently the easiest way to get information about what's in a cache.
+The `cache-status` command in [rachis-cli](xref:rachis-news-target#term-rachis-cli) (i.e., the command line interface equivalent of this command) is currently the easiest way to get information about what's in a cache.
 You can access similar information through the Cache API.
 ```python
 cache.get_keys()

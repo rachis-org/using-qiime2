@@ -1,7 +1,7 @@
 (metadata-merge)=
 # How to merge metadata
 
-Metadata can come from many different sources, and some `rachis` artifacts also [look and behave a lot like metadata](#view-artifacts-as-metadata).
+Metadata can come from many different sources, and some [`rachis`](xref:rachis-news-target#term-rachis) artifacts also [look and behave a lot like metadata](#view-artifacts-as-metadata).
 `rachis` therefore has a few different ways to handle metadata merging.
 
 ## Implicit merging

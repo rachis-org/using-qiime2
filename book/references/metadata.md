@@ -1,7 +1,7 @@
 (metadata-formatting-reference)=
 # Metadata file format
 
-`rachis` metadata is most commonly[^metadata-tsv-exception] stored in a [TSV (i.e. tab-separated values)](https://en.wikipedia.org/wiki/Tab-separated_values) file.
+[`rachis`](xref:rachis-news-target#term-rachis) metadata is most commonly[^metadata-tsv-exception] stored in a [TSV (i.e. tab-separated values)](https://en.wikipedia.org/wiki/Tab-separated_values) file.
 These files typically have a `.tsv` or `.txt` file extension, though it doesn't matter to `rachis` what file extension is used.
 TSV files are simple text files used to store tabular data, and the format is supported by many types of software.
 TSV files can be imported to, edited in, and exported from most spreadsheet programs and databases.

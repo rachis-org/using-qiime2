@@ -1,7 +1,7 @@
 (parallel-tutorial)=
 # Using parallel Pipeline execution
 
-`rachis` provides formal support for parallel computing of [Pipelines](xref:rachis-news-target#term-pipeline) through [Parsl](https://parsl.readthedocs.io/en/stable/1-parsl-introduction.html>).[^formal-informal-parallel]
+[`rachis`](xref:rachis-news-target#term-rachis) provides formal support for parallel computing of [Pipelines](xref:rachis-news-target#term-pipeline) through [Parsl](https://parsl.readthedocs.io/en/stable/1-parsl-introduction.html>).[^formal-informal-parallel]
 This allows for faster execution of `rachis` `Pipelines`, assuming the compute resources are available, by ensuring that pipeline steps that can run simultaneously do run simultaneously.
 
 Parallel Pipeline execution is accessible in different ways depending on which interface you're using.

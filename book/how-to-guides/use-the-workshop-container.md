@@ -186,7 +186,7 @@ In the terminal environment, run the following command:
 rachis info
 ```
 
-This provides information on your QIIME 2 environment, including the versions of `rachis`, Python, and the installed plugins.
+This provides information on your QIIME 2 environment, including the versions of [`rachis`](xref:rachis-news-target#term-rachis), Python, and the installed plugins.
 
 To get a start getting a feel for what you can do with your QIIME 2 deployment, run:
 
