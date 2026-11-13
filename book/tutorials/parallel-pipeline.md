@@ -5,7 +5,7 @@
 This allows for faster execution of `rachis` `Pipelines`, assuming the compute resources are available, by ensuring that pipeline steps that can run simultaneously do run simultaneously.
 
 Parallel Pipeline execution is accessible in different ways depending on which interface you're using.
-Here we illustrate how to run `Pipelines` in parallel using [rachis-cli](xref:rachis-news-target#term-rachis-cli) and [`rachis`'s Python 3 API](<xref:rachis-news-target#term-python 3 api>).
+Here we illustrate how to run `Pipelines` in parallel using [rachis-cli](xref:rachis-news-target#term-rachis-cli) and [`rachis`'s Python 3 API](xref:rachis-news-target#term-python-3-api).
 
 ````{admonition} Reminder
 :class: tip

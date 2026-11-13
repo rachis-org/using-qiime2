@@ -163,7 +163,7 @@ This implies that after your first time running `rachis` in parallel without a c
 Alternatively, when using [rachis-cli](xref:rachis-news-target#term-rachis-cli), you can provide a specific configuration for use in configuring Parsl using the `--parallel-config` option.
 If provided, this overrides the priority order above.
 
-Similarly, when using the [Python 3 API](<xref:rachis-news-target#term-python 3 api>), you can provide a specific configuration by passing a `parsl.Config` object into your `ParallelConfig` context manager.
+Similarly, when using the [Python 3 API](xref:rachis-news-target#term-python-3-api), you can provide a specific configuration by passing a `parsl.Config` object into your `ParallelConfig` context manager.
 
 ````{admonition} user_config_dir and site_config_dir
 :class: note

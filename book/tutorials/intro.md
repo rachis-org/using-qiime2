@@ -3,7 +3,7 @@
 
 The tutorials in *Using `rachis`* provide basic information on how to use [`rachis`](xref:rachis-news-target#term-rachis) ([formerly known as the QIIME 2 Framework](xref:rachis-news-target#q2f-transition)), [rachis-cli](xref:rachis-news-target#term-rachis-cli) (i.e., the official `rachis` command line interface), and the Python 3 API.
 The tutorials make use of the *Tiny Distribution*, and the example plugin `q2-dwq2`.
-This deployment allows for in-depth learning of how `rachis` itself works, and the information you learn here will be relevant across all distributions, including [QIIME 2](https://docs.qiime2.org), [MOSHPIT](https://moshpit.qiime2.org), and [stand-alone plugins](<xref:rachis-news-target#term-stand-alone plugin>) such as [`genome-sampler`](https://genome-sampler.readthedocs.io/en/stable/).
+This deployment allows for in-depth learning of how `rachis` itself works, and the information you learn here will be relevant across all distributions, including [QIIME 2](https://docs.qiime2.org), [MOSHPIT](https://moshpit.qiime2.org), and [stand-alone plugins](xref:rachis-news-target#term-stand-alone-plugin) such as [`genome-sampler`](https://genome-sampler.readthedocs.io/en/stable/).
 When you're ready to perform your own data analysis you'll transition to domain-specific plugins or distributions and their documentation.
 
 Before attempting to run the *Using `rachis`* tutorials, configure your learning environment following the steps here.
