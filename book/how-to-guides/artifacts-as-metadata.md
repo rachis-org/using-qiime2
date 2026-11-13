@@ -15,7 +15,7 @@ curl -sL \
 To view this artifact as metadata, simply pass it in to any method or visualizer that expects to see metadata (e.g. `metadata tabulate` or `emperor plot`):
 
 ```shell
-qiime metadata tabulate \
+rachis metadata tabulate \
     --m-input-file faith_pd_vector.qza \
     --o-visualization tabulated-faith-pd-metadata.qzv
 ```

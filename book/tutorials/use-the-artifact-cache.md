@@ -40,7 +40,7 @@ Note that the steps in the tutorial may require that some or all of the precedin
 First, have `rachis` generate some data that we can use.
 
 ```python
-qiime dwq2 search-and-summarize --example-data ss-usage
+rachis dwq2 search-and-summarize --example-data ss-usage
 ```
 
 Then, change to the directory containing the data.
@@ -57,7 +57,7 @@ Now, let's create a new artifact cache in the current working directory:
 
 ````{tab-item} Command line interface
 ```shell
-qiime tools cache-create --cache my-cache
+rachis tools cache-create --cache my-cache
 ```
 ````
 
@@ -88,7 +88,7 @@ This will store an artifact in the specified cache (`my-cache`) with the specifi
 
 ````{tab-item} Command line interface
 ```shell
-qiime tools cache-store \
+rachis tools cache-store \
    --cache my-cache \
    --artifact-path ./reference-seqs.qza \
    --key my-reference
@@ -118,7 +118,7 @@ You can confirm that the Artifact was added to the cache as follows.
 `````{tab-set}
 ````{tab-item} Command line interface
 ```shell
-qiime tools cache-status --cache my-cache
+rachis tools cache-status --cache my-cache
 ```
 ````
 
@@ -150,7 +150,7 @@ If you want it to go faster, you can run it in [parallel](#parallel-tutorial).)
 `````{tab-set}
 ````{tab-item} Command line interface
 ```shell
-qiime dwq2 search-and-summarize \
+rachis dwq2 search-and-summarize \
     --i-query-seqs query-seqs.qza \
     --i-reference-seqs my-cache:my-reference \
     --m-reference-metadata-file reference-metadata.tsv \
@@ -188,7 +188,7 @@ In this example, the `hits` output artifact is being written to the cache.
 `````{tab-set}
 ````{tab-item} Command line interface
 ```shell
-qiime dwq2 search-and-summarize \
+rachis dwq2 search-and-summarize \
     --i-query-seqs query-seqs.qza \
     --i-reference-seqs my-cache:my-reference \
     --m-reference-metadata-file reference-metadata.tsv \
@@ -219,7 +219,7 @@ We can remove our reference data.
 `````{tab-set}
 ````{tab-item} Command line interface
 ```shell
-qiime tools cache-remove \
+rachis tools cache-remove \
    --cache my-cache \
    --key my-reference
 ```
@@ -242,7 +242,7 @@ You can learn about these as follows.
 `````{tab-set}
 ````{tab-item} Command line interface
 ```shell
-qiime tools --help
+rachis tools --help
 ```
 See the tools that begin with `cache-`.
 ````

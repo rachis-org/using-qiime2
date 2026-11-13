@@ -183,7 +183,7 @@ You'll then have command line access to QIIME 2.
 In the terminal environment, run the following command:
 
 ```shell
-qiime info
+rachis info
 ```
 
 This provides information on your QIIME 2 environment, including the versions of `rachis`, Python, and the installed plugins.
@@ -191,21 +191,21 @@ This provides information on your QIIME 2 environment, including the versions of
 To get a start getting a feel for what you can do with your QIIME 2 deployment, run:
 
 ```shell
-qiime --help
+rachis --help
 ```
 
 This provides a list of the available QIIME 2 plugins.
 To learn more about what you can do with one of them (for example, the `feature-table` plugin), call:
 
 ```shell
-qiime feature-table --help
+rachis feature-table --help
 ```
 
 This will display a list of actions (i.e., commands) that are available in that plugin.
 To learn how to use one, for example `filter-samples`, call:
 
 ```shell
-qiime feature-table filter-samples --help
+rachis feature-table filter-samples --help
 ```
 
 That will provide help text and a list of examples that illustrate how to use the command to achieve different goals.

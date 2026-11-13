@@ -20,21 +20,22 @@ You can now activate the environment you just created using `conda activate`, as
 To test your environment, run:
 
 ```bash
-qiime info
+rachis info
 ```
 
 You should see something like the following, though the version numbers you'll see may be different:
 
 ```
 System versions
-Python version: 3.10.14
-QIIME 2 release: 2025.4
-QIIME 2 version: 2025.4.0
-q2cli version: 2025.4.0
+Python version: 3.12.15
+Parsl version: 2026.2.23
+rachis release: 2026.10
+rachis version: 2026.10.0
+rachis-cli version: 2026.10.0
 
 Installed plugins
-metadata: 2025.4.0
-types: 2025.4.0
+metadata: 2026.10.0
+types: 2026.10.0
 
 ...
 ```
@@ -53,19 +54,20 @@ Run the following command from your `using-qiime2` conda environment (i.e., afte
 pip install https://github.com/caporaso-lab/q2-dwq2/archive/refs/heads/main.zip
 ```
 
-If you run `qiime info` again, you should now see a new plugin, `dwq2`, in the list of *Installed Plugins*.
+If you run `rachis info` again, you should now see a new plugin, `dwq2`, in the list of *Installed Plugins*.
 
 ```
 System versions
-Python version: 3.10.14
-QIIME 2 release: 2025.4
-QIIME 2 version: 2025.4.0
-q2cli version: 2025.4.0
+Python version: 3.12.15
+Parsl version: 2026.2.23
+rachis release: 2026.10
+rachis version: 2026.10.0
+rachis-cli version: 2026.10.0
 
 Installed plugins
 dwq2: 0+unknown
-metadata: 2025.4.0
-types: 2025.4.0
+metadata: 2026.10.0
+types: 2026.10.0
 
 ...
 ```
@@ -75,19 +77,19 @@ types: 2025.4.0
 To see the list of available plugins, along with some additional information, run:
 
 ```shell
-qiime --help
+rachis --help
 ```
 
 To see what functionality, or [Actions](xref:rachis-news-target#term-action) a plugin defines, call help on that plugin:
 
 ```shell
-qiime dwq2 --help
+rachis dwq2 --help
 ```
 
 To learn how to use a specific action, call help on it:
 
 ```shell
-qiime dwq2 nw-align --help
+rachis dwq2 nw-align --help
 ```
 
 Take a few minutes now to explore `q2-dwq2`.

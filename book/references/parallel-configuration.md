@@ -144,7 +144,7 @@ action_name = "tpool"
 Using [rachis-cli](xref:rachis-news-target#term-rachis-cli), you can see your current `qiime2_config.toml` file by running:
 
 ```shell
-qiime info --config-level 2
+rachis info --config-level 2
 ```
 
 (qiime2-configuration-precedence)=
@@ -315,7 +315,7 @@ conda activate q2-shotgun-dev
 export TMPDIR=/scratch/<uname>/tmp
 export CACHE=/scratch/<uname>/cache
 
-qiime moshpit classify-kraken2 \
+rachis moshpit classify-kraken2 \
         --i-seqs "$CACHE:mp-demux" \
         --i-kraken2-db "$CACHE:workshop-kraken-db" \
         --p-threads 20 \

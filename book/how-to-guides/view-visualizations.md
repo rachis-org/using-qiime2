@@ -11,7 +11,7 @@
 
 ## rachis-cli
 
-If you're using [rachis-cli](xref:rachis-news-target#term-rachis-cli) on a computer with an active display (i.e., not one that you're connected to over ssh), you should be able to view your visualization by calling `qiime tools view`.
+If you're using [rachis-cli](xref:rachis-news-target#term-rachis-cli) on a computer with an active display (i.e., not one that you're connected to over ssh), you should be able to view your visualization by calling `rachis tools view`.
 
 ## Jupyter Notebooks: Experimental
 

@@ -26,13 +26,13 @@ Review the help text for a `rachis` `Pipeline`.
 Pay special attention to the usage examples at the bottom of the help text.
 
 ```shell
-qiime dwq2 search-and-summarize --help
+rachis dwq2 search-and-summarize --help
 ```
 
 Have `rachis` generate example data that can be used to run the usage example.
 
 ```shell
-qiime dwq2 search-and-summarize --example-data ss-usage
+rachis dwq2 search-and-summarize --example-data ss-usage
 ```
 
 This will create a new directory for `search-and-summarize` usage example data.
@@ -51,7 +51,7 @@ On my Apple MacBook Pro (M3) it ran for approximately 6 minutes.
 ```
 
 ```shell
-qiime dwq2 search-and-summarize \
+rachis dwq2 search-and-summarize \
     --i-query-seqs query-seqs.qza \
     --i-reference-seqs reference-seqs.qza \
     --m-reference-metadata-file reference-metadata.tsv \
@@ -65,7 +65,7 @@ This will run this command in parallel using a default parallel configuration (l
 Note that the output filenames this time are adapted to **prepend `parallel-` to each file name**.
 
 ```shell
-qiime dwq2 search-and-summarize \
+rachis dwq2 search-and-summarize \
     --i-query-seqs query-seqs.qza \
     --i-reference-seqs reference-seqs.qza \
     --m-reference-metadata-file reference-metadata.tsv \

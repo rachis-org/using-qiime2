@@ -10,7 +10,7 @@ This supports merging of metadata that contains **overlapping ids, but not overl
 Simply passing ``--m-input-file`` multiple times will combine the metadata columns in the specified files:
 
 ```shell
-qiime metadata tabulate \
+rachis metadata tabulate \
     --m-input-file sample-metadata-1.tsv \
     --m-input-file sample-metadata-2.tsv \
     --o-visualization tabulated-combined-metadata.qzv
@@ -28,14 +28,14 @@ This can be achieved with the `merge` action provided by the `q2-metadata` plugi
 The result will be the union (i.e., outer join) of the ids and columns from the two metadata inputs.
 Merging metadata with **neither overlapping ids or overlapping column names** is also possible with this action.
 
-Call `qiime metadata merge --help` for detailed information on how to use this command.
+Call `rachis metadata merge --help` for detailed information on how to use this command.
 
 Attempting to merge metadata with both overlapping ids and overlapping columns will currently fail because conflicting column values for a sample are not resolved.
 See [](#merge-metadata-conflict) for more discussion of this topic.
 
 To explicitly merge more than two metadata objects, run this command multiple times, iteratively, using the output of the previous run as one of the metadata inputs.
 
-The output of `qiime metadata merge` is an `ImmutableMetadata` artifact (because `rachis` methods only ever produce artifacts).
+The output of `rachis metadata merge` is an `ImmutableMetadata` artifact (because `rachis` methods only ever produce artifacts).
 This artifact can be used anywhere that a metadata file can be used, or it can be exported to a metadata `.tsv` file in the typical format.
 
 ## Merging Artifacts with Metadata
@@ -50,7 +50,7 @@ curl -sL \
   "https://data.qiime2.org/2021.4/tutorials/metadata/unweighted_unifrac_pcoa_results.qza" > \
   "unweighted_unifrac_pcoa_results.qza"
 
-qiime emperor plot \
+rachis emperor plot \
     --i-pcoa unweighted_unifrac_pcoa_results.qza \
     --m-metadata-file sample-metadata.tsv \
     --m-metadata-file faith_pd_vector.qza \

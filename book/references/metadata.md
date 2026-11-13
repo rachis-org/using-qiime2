@@ -142,7 +142,7 @@ Based on our experiences we recommend the following attributes for identifiers:
 - Identifiers should contain only ASCII alphanumeric characters (i.e. in the range of `[a-z]`, `[A-Z]`, or `[0-9]`), the period (`.`) character, or the dash (`-`) character.
 
 An important point to remember is that sometimes values in your sample metadata can become identifiers.
-For example, taxonomy annotations can become feature identifiers following `qiime taxa collapse`, and sample or feature metadata values can become identifiers after applying `qiime feature-table group`.
+For example, taxonomy annotations can become feature identifiers following `rachis taxa collapse`, and sample or feature metadata values can become identifiers after applying `rachis feature-table group`.
 If you plan to apply these or similar methods where metadata values can become identifiers, you will be less likely to encounter problems if the values adhere to these identifier recommendations as well.
 
 ```{tip}
@@ -169,7 +169,7 @@ This bypasses the column type inference described above.
 This can be useful if there is a column that appears to be numeric, but should actually be treated as categorical metadata (e.g. a `Subject` column where subjects are labeled `1`, `2`, `3`, etc.).
 Explicitly declaring a column's type also makes your metadata file more descriptive because the intended column type is included with the metadata, instead of relying on software to infer the type (which isn't always transparent).
 
-You can add a *comment directive* to declare column types in your metadata file manually or through the [rachis-cli](xref:rachis-news-target#term-rachis-cli) command line utilities (call `qiime tools`).
+You can add a *comment directive* to declare column types in your metadata file manually or through the [rachis-cli](xref:rachis-news-target#term-rachis-cli) command line utilities (call `rachis tools`).
 
 For manual specifications within your metadata file(s), comment directive line(s) must appear **directly** below the header.
 The row's first cell must be `#q2:types` to indicate the row is a *comment directive*.
@@ -177,13 +177,13 @@ Subsequent cells may contain the values `categorical` or `numeric` (both case-in
 The empty cell is also supported if you do not wish to assign a type to a column (the type will be inferred in that case).
 Thus, it is easy to include this comment directive without having to declare types for every column in your metadata.
 
-This functionality is now also supported directly through [rachis-cli](xref:rachis-news-target#term-rachis-cli) by calling `qiime tools cast-metadata`.
+This functionality is now also supported directly through [rachis-cli](xref:rachis-news-target#term-rachis-cli) by calling `rachis tools cast-metadata`.
 This utility allows for bulk specifications to your metadata file(s) column types, set to either **categorical** or **numeric**.
 This tool utilizes the aforementioned comment directive, but allows for inline data manipulation (or the ability to automate column type assignment through a custom script), which can be a more robust method than manual file manipulation.
 
 ````{margin}
 ```{tip}
-The command `qiime metadata tabulate` can be used to review the column types of your `rachis` Metadata.
+The command `rachis metadata tabulate` can be used to review the column types of your `rachis` Metadata.
 This works whether you're using the comment directive, type inference, or a combination of the two approaches.
 ```
 ````

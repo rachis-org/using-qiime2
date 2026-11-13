@@ -130,7 +130,7 @@ Below is the workflow for signing an example [Result](xref:rachis-news-target#te
 
 ````{tab-item} Command line interface
 ```shell
-qiime tools annotation-create \
+rachis tools annotation-create \
   --input-path my-result.qza \
   --annotation-type Signature \
   --name 'mysignature' \
@@ -176,7 +176,7 @@ First, find the name of the signature that you'd like to verify by running the f
 
 ````{tab-item} Command line interface
 ```shell
-qiime tools annotation-list \
+rachis tools annotation-list \
   --input-path signed-result.qza
 
 ID:        ccbedc23-03f0-4092-ac24-4eeed467ece1
@@ -208,7 +208,7 @@ Next, verify the signature as follows, providing the name:
 
 ````{tab-item} Command line interface
 ```shell
-qiime tools signature-verify \
+rachis tools signature-verify \
   --input-path my-signed-result.qza \
   --name 'signature-name'
 ```
