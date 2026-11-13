@@ -1,8 +1,8 @@
 (metadata-merge)=
 # How to merge metadata
 
-Metadata can come from many different sources, and some QIIME 2 artifacts also [look and behave a lot like metadata](#view-artifacts-as-metadata).
-QIIME 2 therefore has a few different ways to handle metadata merging.
+Metadata can come from many different sources, and some `rachis` artifacts also [look and behave a lot like metadata](#view-artifacts-as-metadata).
+`rachis` therefore has a few different ways to handle metadata merging.
 
 ## Implicit merging
 
@@ -19,7 +19,7 @@ qiime metadata tabulate \
 The resulting metadata after the merge will contain the intersection of the identifiers across all of the specified files (i.e., an inner join).
 In other words, the merged metadata will only contain identifiers that are shared across all provided metadata files.
 
-Implicit metadata merging is supported anywhere that metadata is accepted in QIIME 2.
+Implicit metadata merging is supported anywhere that metadata is accepted in `rachis`.
 
 ## Explicit merging
 
@@ -35,7 +35,7 @@ See [](#merge-metadata-conflict) for more discussion of this topic.
 
 To explicitly merge more than two metadata objects, run this command multiple times, iteratively, using the output of the previous run as one of the metadata inputs.
 
-The output of `qiime metadata merge` is an `ImmutableMetadata` artifact (because QIIME 2 methods only ever produce artifacts).
+The output of `qiime metadata merge` is an `ImmutableMetadata` artifact (because `rachis` methods only ever produce artifacts).
 This artifact can be used anywhere that a metadata file can be used, or it can be exported to a metadata `.tsv` file in the typical format.
 
 ## Merging Artifacts with Metadata
@@ -60,10 +60,10 @@ qiime emperor plot \
 (merge-metadata-conflict)=
 ## Merging metadata with potentially conflicting values
 
-QIIME 2 does not have support for merging metadata with potentially conflicting values.
+`rachis` does not have support for merging metadata with potentially conflicting values.
 This can arise if different metadata that you want to merge has **overlapping identifiers *and* overlapping column names**.
 For example if the both metadata files being merged have an `age` column, each could provide a different `age` value for the same sample.
-QIIME 2 doesn't attempt to resolve that - it's up to you to do that.
+`rachis` doesn't attempt to resolve that - it's up to you to do that.
 
 Our current recommendations for how to handle a case like this are:
  - If the overlapping columns do not contain conflicting information, don't duplicate them across metadata files.

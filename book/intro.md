@@ -71,8 +71,8 @@ So what is *Using `rachis`?*[^1]
 The distributions and plugins described above are all built on `rachis`, so *Using `rachis`* presents information that is general to all of them.
 That includes things like [using `Artifacts` as metadata](#view-artifacts-as-metadata), [replaying provenance](https://github.com/rachis-org/using-qiime2/issues/13), [creating and using an artifact cache](#artifact-cache-tutorial), [configuring](#parallel-configuration) and [using](#parallel-tutorial) our [Parsl](http://parsl-project.org/)-based parallel computing framework, and more.
 
-*Using `rachis`* will also include chapters that can help you understand the system when you want to go deeper, including things like what [Artifacts](xref:rachis-news-target#term-artifact) (e.g., [.qza](xref:rachis-news-target#term-qza) files) and [Visualizations](xref:rachis-news-target#term-visualization) (e.g., [.qzv](xref:rachis-news-target#term-qzv) files) [are](https://github.com/rachis-org/using-qiime2/issues/11), and [why you need to import your data before using QIIME 2](https://github.com/rachis-org/using-qiime2/issues/12).
-**Understanding these topics will help you carry out advanced biological data science workflows and manage the corresponding data, but they aren't strictly necessary for performing data with tools that build on QIIME 2.**
+*Using `rachis`* will also include chapters that can help you understand the system when you want to go deeper, including things like what [Artifacts](xref:rachis-news-target#term-artifact) (e.g., [.qza](xref:rachis-news-target#term-qza) files) and [Visualizations](xref:rachis-news-target#term-visualization) (e.g., [.qzv](xref:rachis-news-target#term-qzv) files) [are](https://github.com/rachis-org/using-qiime2/issues/11), and [why you need to import your data before using `rachis`](https://github.com/rachis-org/using-qiime2/issues/12).
+**Understanding these topics will help you carry out advanced biological data science workflows and manage the corresponding data, but they aren't strictly necessary for performing data with tools that build on `rachis`.**
 
 If you're ready to become a `rachis` power user, read on...
 

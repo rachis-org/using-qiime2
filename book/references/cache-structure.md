@@ -40,4 +40,4 @@ Each pool contains symlinks to all of the data it contains.
 Each pool contains symlinks to each element in the data directory the process that created the pool has used in some way (created, loaded, etc.).
 These symlinks are ephemeral and have lifetimes <= the lifetime of the process that created them.
 More permanent storage is done using keys.
-- `VERSION`: This file contains some information QIIME 2 uses to determine what version of QIIME 2 was used to create the cache and what version of cache it is (if we make breaking changes in the future this version number will allow for backwards compatibility).
+- `VERSION`: This file contains some information `rachis` uses to determine what version of `rachis` was used to create the cache and what version of cache it is (if we make breaking changes in the future this version number will allow for backwards compatibility).

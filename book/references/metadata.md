@@ -1,29 +1,29 @@
 (metadata-formatting-reference)=
 # Metadata file format
 
-QIIME 2 metadata is most commonly[^metadata-tsv-exception] stored in a [TSV (i.e. tab-separated values)](https://en.wikipedia.org/wiki/Tab-separated_values) file.
-These files typically have a `.tsv` or `.txt` file extension, though it doesn't matter to QIIME 2 what file extension is used.
+`rachis` metadata is most commonly[^metadata-tsv-exception] stored in a [TSV (i.e. tab-separated values)](https://en.wikipedia.org/wiki/Tab-separated_values) file.
+These files typically have a `.tsv` or `.txt` file extension, though it doesn't matter to `rachis` what file extension is used.
 TSV files are simple text files used to store tabular data, and the format is supported by many types of software.
 TSV files can be imported to, edited in, and exported from most spreadsheet programs and databases.
-Thus it's usually straightforward to manipulate QIIME 2 metadata using the software of your choosing.
+Thus it's usually straightforward to manipulate `rachis` metadata using the software of your choosing.
 If in doubt, we recommend using a spreadsheet program such as Google Sheets to edit and export your metadata files.
 
 Because metadata files contain tabular data, we describe their formatting in terms of **rows** and **columns**.
-The commonality across QIIME 2 metadata files is that the first [non-comment, non-empty](#comments-and-empty-rows) row of the file defines the column headers, and the first column contains a unique identifier for each metadata entry.
-The following sections describe the formatting requirements for QIIME 2 metadata files.
+The commonality across `rachis` metadata files is that the first [non-comment, non-empty](#comments-and-empty-rows) row of the file defines the column headers, and the first column contains a unique identifier for each metadata entry.
+The following sections describe the formatting requirements for `rachis` metadata files.
 
 There is no universal standard for TSV files.
-It is important to adhere to the requirements described in this document to understand how QIIME 2 will interpret your metadata file's contents.
+It is important to adhere to the requirements described in this document to understand how `rachis` will interpret your metadata file's contents.
 
 ```{admonition} Warning: Do not include confidential information in your metadata.
 :class: warning
-QIIME 2 goes to great lengths to ensure that your bioinformatics workflow will be reproducible.
+`rachis` goes to great lengths to ensure that your bioinformatics workflow will be reproducible.
 This includes recording information about your analysis inside of your Results' data provenance, and the recorded information includes metadata that you provided to run specific commands.
-For this and other reasons, we strongly recommend that you **never include confidential information, such as Personally Identifying Information (PII), in your QIIME 2 metadata**.
-**Because QIIME 2 stores metadata in your data provenance, confidential information that you use in a QIIME 2 analysis will persist in downstream Results.**
+For this and other reasons, we strongly recommend that you **never include confidential information, such as Personally Identifying Information (PII), in your `rachis` metadata**.
+**Because `rachis` stores metadata in your data provenance, confidential information that you use in a `rachis` analysis will persist in downstream Results.**
 
 Instead of including confidential information in your metadata, you should encode it with variables that only authorized individuals have access to.
-For example, subject names should be replaced with anonymized subject identifiers before use with QIIME 2.
+For example, subject names should be replaced with anonymized subject identifiers before use with `rachis`.
 ```
 
 ```{warning}
@@ -35,7 +35,7 @@ This is something that you need to watch out for when working with your metadata
 ## Comments, comment directives, and empty rows
 
 Rows whose first cell begins with the pound sign (`#`) are interpreted as comments and may appear anywhere in the file.
-Comment rows are ignored by QIIME 2 and are for informational purposes only.
+Comment rows are ignored by `rachis` and are for informational purposes only.
 Inline comments (i.e., comments that begin part-way through a row or at the end of a row) are not supported.
 
 Rows beginning with `#q2:` are interpreted as **comment directives** and should not be used unless they are used in a comment directive (e.g., `q2:types` or `q2:missing`).
@@ -90,7 +90,7 @@ The following rules apply to IDs:
 ## Metadata columns
 
 The ID column is the first column in the metadata file, and can optionally be followed by additional columns defining metadata associated with each sample or feature ID.
-Metadata files are not required to have additional metadata columns, so a file containing only an ID column is a valid QIIME 2 metadata file.
+Metadata files are not required to have additional metadata columns, so a file containing only an ID column is a valid `rachis` metadata file.
 
 The following rules apply to column names:
 
@@ -131,8 +131,8 @@ This rule is applied before any other rules described in this section.
 (identifier-recommendations)=
 ## Recommendations for identifiers
 
-Our goal with QIIME 2 is to support arbitrary Unicode characters in all cells of metadata files.
-However, given that QIIME 2 plugins and interfaces can be developed by anyone, we can't make a guarantee that arbitrary Unicode characters will work with all plugins and interfaces.
+Our goal with `rachis` is to support arbitrary Unicode characters in all cells of metadata files.
+However, given that `rachis` plugins and interfaces can be developed by anyone, we can't make a guarantee that arbitrary Unicode characters will work with all plugins and interfaces.
 We can therefore make recommendations to users about characters that should be safe to use in identifiers, and [we are preparing resources for plugin and interface developers](https://github.com/rachis-org/developing-with-qiime2/issues/127) to help them make their software as robust as possible.
 
 Sample and feature identifiers with problematic characters tend to cause the most issues for our users.
@@ -154,17 +154,17 @@ The [cual-id paper](https://doi.org/10.1128/mSystems.00010-15) also provides som
 Some bioinformatics tools may have more restrictive requirements on identifiers than the recommendations that are outlined here.
 For example, Illumina sample sheet identifiers cannot have `.` characters, while we do include those in our set of recommended characters.
 Similarly, [Phylip](http://evolution.genetics.washington.edu/phylip.html) requires that identifiers are a maximum of 10 characters, while we recommend length 36 or less.
-If you plan to export your data for use with other tools that may have more restrictive requirements on identifiers, we recommend that you adhere to those requirements in your QIIME 2 metadata as well, to simplify subsequent processing steps.
+If you plan to export your data for use with other tools that may have more restrictive requirements on identifiers, we recommend that you adhere to those requirements in your `rachis` metadata as well, to simplify subsequent processing steps.
 ```
 
 ## Column types
 
-QIIME 2 currently supports *categorical* and *numeric* metadata columns.
-By default, QIIME 2 will attempt to infer the type of each metadata column: if the column consists only of numbers or missing data, the column is inferred to be *numeric*.
+`rachis` currently supports *categorical* and *numeric* metadata columns.
+By default, `rachis` will attempt to infer the type of each metadata column: if the column consists only of numbers or missing data, the column is inferred to be *numeric*.
 Otherwise, if the column contains any non-numeric values, the column is inferred to be *categorical*.
 Missing data (i.e. empty cells) are supported in categorical columns as well as numeric columns.
 
-QIIME 2 supports an optional **comment directive** to allow users to explicitly state a column's type.
+`rachis` supports an optional **comment directive** to allow users to explicitly state a column's type.
 This bypasses the column type inference described above.
 This can be useful if there is a column that appears to be numeric, but should actually be treated as categorical metadata (e.g. a `Subject` column where subjects are labeled `1`, `2`, `3`, etc.).
 Explicitly declaring a column's type also makes your metadata file more descriptive because the intended column type is included with the metadata, instead of relying on software to infer the type (which isn't always transparent).
@@ -183,7 +183,7 @@ This tool utilizes the aforementioned comment directive, but allows for inline d
 
 ````{margin}
 ```{tip}
-The command `qiime metadata tabulate` can be used to review the column types of your QIIME 2 Metadata.
+The command `qiime metadata tabulate` can be used to review the column types of your `rachis` Metadata.
 This works whether you're using the comment directive, type inference, or a combination of the two approaches.
 ```
 ````
@@ -204,7 +204,7 @@ If a column is to be interpreted as a *numeric* metadata column (either through 
   Numbers exceeding 15 total digits are unsupported and will result in undefined behavior.
 
 - Common representations of *not a number* (e.g. `NaN`, `nan`) or infinity (e.g. `inf`, `-Infinity`) are **not supported**.
-  Use an empty cell for missing data (e.g. instead of `NaN`). Infinity is not supported at this time in QIIME 2 metadata files.
+  Use an empty cell for missing data (e.g. instead of `NaN`). Infinity is not supported at this time in `rachis` metadata files.
 
 (advanced-missing-metadata)=
 ## Advanced missing metadata value encoding
@@ -225,13 +225,13 @@ The empty cell is also supported if you do not wish to assign a missing value en
 
 ## Advanced metadata formatting
 
-If you're creating TSV files manually (e.g. in a text editor) or writing your own software to consume or produce QIIME 2 metadata files this section provides additional formatting details.
-If you're creating and exporting QIIME 2 metadata files using a spreadsheet program (e.g. Microsoft Excel, Google Sheets) you can skip this content.
+If you're creating TSV files manually (e.g. in a text editor) or writing your own software to consume or produce `rachis` metadata files this section provides additional formatting details.
+If you're creating and exporting `rachis` metadata files using a spreadsheet program (e.g. Microsoft Excel, Google Sheets) you can skip this content.
 
 ### TSV dialect and parser
 
-QIIME 2 attempts to interoperate with TSV files exported from Microsoft Excel, as this is the most common TSV "dialect" we have seen in use.
-The QIIME 2 metadata parser (i.e. reader) uses the [Python csv module](https://docs.python.org/3/library/csv.html) `excel-tab` dialect for parsing TSV metadata files.
+`rachis` attempts to interoperate with TSV files exported from Microsoft Excel, as this is the most common TSV "dialect" we have seen in use.
+The `rachis` metadata parser (i.e. reader) uses the [Python csv module](https://docs.python.org/3/library/csv.html) `excel-tab` dialect for parsing TSV metadata files.
 This dialect supports wrapping fields in double quote characters (`"`) to allow for tab, newline, and carriage return characters within a field. To include a literal double quote character in a field, the double quote character must be immediately preceded by another double quote character.
 See the [Python csv module](https://docs.python.org/3/library/csv.html) for complete documentation on the `excel-tab` dialect.
 
@@ -240,7 +240,7 @@ See the [Python csv module](https://docs.python.org/3/library/csv.html) for comp
 Metadata files must be encoded as UTF-8, which is backwards-compatible with ASCII encoding.
 
 Unix line endings (`\n`), Windows/DOS line endings (`\r\n`), and "classic Mac OS" line endings (`\r`) are all supported by the metadata parser for interoperability.
-When metadata files are written to disk in QIIME 2, the line endings will always be `\r\n` (Windows/DOS line endings).
+When metadata files are written to disk in `rachis`, the line endings will always be `\r\n` (Windows/DOS line endings).
 
 ### Trailing empty cells and jagged data
 
@@ -251,6 +251,6 @@ These trailing cells/columns may be jagged (or not); they will be ignored either
 If a row doesn't contain as many fields as declared by the header, empty cells will be padded to match the header length (again, this is mainly for interoperability with exported spreadsheets).
 
 
-[^metadata-tsv-exception]: In addition to TSV files, some QIIME 2 Artifacts (i.e. `.qza` files) can also be used as metadata.
+[^metadata-tsv-exception]: In addition to TSV files, some `rachis` Artifacts (i.e. `.qza` files) can also be used as metadata.
  See [](#view-artifacts-as-metadata) for details.
 [^36-characters]: The length recommended here (36 characters or less) is designed to be as short as possible while still supporting version 4 UUIDs formatted with dashes.

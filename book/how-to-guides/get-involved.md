@@ -39,10 +39,10 @@ When the new page goes live, [we'll provide instructions](https://github.com/rac
 
 ## Build a plugin
 
-If you're a developer and want to add functionality to the QIIME 2 ecosystem, consider creating a plugin.
+If you're a developer and want to add functionality to the `rachis` ecosystem, consider creating a plugin.
 You can find detailed documentation in [*Developing with `rachis`*](https://develop.rachis.org) on [how to build a plugin](https://develop.rachis.org/en/latest/plugins/tutorials/intro.html), [how to have it listed on rachis-library](https://develop.rachis.org/en/latest/plugins/how-to-guides/distribute-on-library.html), [tips on how to publicize it](https://develop.rachis.org/en/latest/plugins/how-to-guides/publicize.html), and more.
 
-For the sake of efficiency, QIIME 2 functionality is intentionally decentralized.
+For the sake of efficiency, `rachis` functionality is intentionally decentralized.
 It's generally much quicker to get your tools out there if you're building and distributing your own plugins as opposed to adding functionality to other people's plugins.
 If you're building your own, you're in charge of when it's ready to go out to users; if you're contributing to someone else's plugin, their code review schedule may be a bottleneck for you.
 
@@ -57,7 +57,7 @@ For example, as of this writing, 7 of the 10 most view posts on the Forum are do
 :alt: List of top posts on the QIIME 2 Forum as of 3 March 2025.
 ```
 
-For examples of the other types of content or tools created as contributions to the QIIME 2 ecosystem, see [Community Contributions](https://forum.qiime2.org/c/community-contributions/15) on the Forum.
+For examples of the other types of content or tools created as contributions to the `rachis` ecosystem, see [Community Contributions](https://forum.qiime2.org/c/community-contributions/15) on the Forum.
 Creating and sharing things that you find useful is a great way to get involved in the community and to connect with others with similar interests.
 Just be sure that what you're sharing is reliable, and be responsive to questions you get.
 

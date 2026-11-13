@@ -3,7 +3,7 @@
 
 ## rachis-view
 
-QIIME 2 visualizations can be loaded at [rachis-view](https://view.rachis.org).
+`rachis` visualizations can be loaded at [rachis-view](https://view.rachis.org).
 
 ```{admonition} Video
 [This video](https://t.co/eJbm03cnSa) on the QIIME 2 YouTube channel illustrates how to use rachis-view.
@@ -15,7 +15,7 @@ If you're using [rachis-cli](xref:rachis-news-target#term-rachis-cli) on a compu
 
 ## Jupyter Notebooks: Experimental
 
-QIIME 2 Visualizations can be viewed and interacted with inline in Jupyter Notebooks.
+`rachis` Visualizations can be viewed and interacted with inline in Jupyter Notebooks.
 Before starting your Jupyter server, run the following command:
 
 ```shell

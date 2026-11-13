@@ -1,11 +1,11 @@
 (artifact-cache-tutorial)=
 # Using an Artifact Cache
 
-An artifact cache allows users to have finer control over where and how QIIME 2 [Results](xref:rachis-news-target#term-result) are stored on disk.
+An artifact cache allows users to have finer control over where and how `rachis` [Results](xref:rachis-news-target#term-result) are stored on disk.
 
 Artifact caches serve two primary purposes:
-1. Providing the user with control over where QIIME 2 stores its working (temporary) files.
-2. Avoiding the overhead of unzipping QIIME 2 `Results` every time they're used.
+1. Providing the user with control over where `rachis` stores its working (temporary) files.
+2. Avoiding the overhead of unzipping `rachis` `Results` every time they're used.
 
 Users can create and interact with artifact caches via both the Python API and the CLI.
 This tutorial will provide instructions for both.
@@ -16,13 +16,13 @@ After an artifact cache is created, it can be used to store `Results` as unzippe
 
 ```{warning}
 Users should **not** edit or otherwise write to the cache directory directly.
-The directory should only be modified via the provided QIIME 2 APIs.
+The directory should only be modified via the provided `rachis` APIs.
 The only exception is if you'd like to delete a cache, in which case you can just remove the top-level directory.
 ```
 
 ## A use case for the artifact cache
 
-Consider a use case where you have a very large artifact, say an 80 gigabyte reference sequence database, and you are regularly using this database as an input to QIIME 2 [Actions](xref:rachis-news-target#term-action) on a cluster.
+Consider a use case where you have a very large artifact, say an 80 gigabyte reference sequence database, and you are regularly using this database as an input to `rachis` [Actions](xref:rachis-news-target#term-action) on a cluster.
 It would be ideal to avoid constantly unzipping this large database into and out of a `.qza` file.
 It may also be ideal to store this artifact in a location that all users and all worker nodes on the cluster have access to, to avoid multiple copies of this file being stored on the system (e.g., under different users' home directories).
 
@@ -37,7 +37,7 @@ As long as the cache is stored in a location that all worker nodes can access, i
 The following steps will illustrate how to create a new cache, add an artifact to it, use an artifact from it, and more.
 Note that the steps in the tutorial may require that some or all of the preceding steps have been run.
 
-First, have QIIME 2 generate some data that we can use.
+First, have `rachis` generate some data that we can use.
 
 ```python
 qiime dwq2 search-and-summarize --example-data ss-usage
@@ -138,7 +138,7 @@ Now, you can reference the artifact from the cache when calling Actions.
 Artifacts in a cache are referenced as `path-to-cache:key`.
 So, as long as you're working in the same directory as where your cache is stored, the following command should run.
 
-You can also use your cache to store all temporary files created by your QIIME 2 action.
+You can also use your cache to store all temporary files created by your `rachis` action.
 This is done using the `--use-cache` parameter on the cli and by withing in your `Cache` object as a context manager in the Python API.
 It is not mandatory to do this; however, it is recommended to do this any time you are loading data from or saving data to a cache.
 If you are loading data from/saving data to multiple caches in one action, prefer using the one that has the larger amount of data moving into/out of it.
@@ -181,7 +181,7 @@ with cache:
 
 ``````{admonition} Outputting Results directly to a cache
 :class: tip, dropdown
-It's also possible to write outputs from QIIME 2 Actions to a cache.
+It's also possible to write outputs from `rachis` Actions to a cache.
 To do that, you'd reference the cache and key in the same way as for an input.
 In this example, the `hits` output artifact is being written to the cache.
 
