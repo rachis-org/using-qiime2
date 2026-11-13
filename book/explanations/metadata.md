@@ -4,7 +4,7 @@
 Metadata provides the key to gaining biological insight from your data.
 In QIIME 2, **sample metadata** may include technical details, such as the DNA barcodes that were used for each sample in a multiplexed sequencing run, or descriptions of the samples, such as which subject, time point, and body site each sample came from in a human microbiome time series.
 **Feature metadata** is often a feature annotation, such as the taxonomy assigned to an amplicon sequence variant (ASV).
-Sample and feature metadata are used by many plugins, and examples are provided throughout *Using QIIME 2* and other documentation illustrating how to work with metadata in QIIME 2.
+Sample and feature metadata are used by many plugins, and examples are provided throughout *Using `rachis`* and other documentation illustrating how to work with metadata in QIIME 2.
 
 Sample metadata is usually specific to a given microbiome study, and compiling it is typically a step you will have started before beginning your QIIME 2 analysis.
 It is up to the investigator to decide what information is collected and tracked as metadata.

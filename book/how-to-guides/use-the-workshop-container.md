@@ -186,7 +186,7 @@ In the terminal environment, run the following command:
 qiime info
 ```
 
-This provides information on your QIIME 2 environment, including the versions of the QIIME 2 framework, Python, and the installed plugins.
+This provides information on your QIIME 2 environment, including the versions of `rachis`, Python, and the installed plugins.
 
 To get a start getting a feel for what you can do with your QIIME 2 deployment, run:
 

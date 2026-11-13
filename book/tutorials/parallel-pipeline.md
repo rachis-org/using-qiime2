@@ -5,7 +5,7 @@ QIIME 2 provides formal support for parallel computing of [Pipelines](xref:rachi
 This allows for faster execution of QIIME 2 `Pipelines`, assuming the compute resources are available, by ensuring that pipeline steps that can run simultaneously do run simultaneously.
 
 Parallel Pipeline execution is accessible in different ways depending on which interface you're using.
-Here we illustrate how to run `Pipelines` in parallel using [q2cli` and {term}`QIIME 2's Python 3 API](xref:rachis-news-target#term-python 3 API).
+Here we illustrate how to run `Pipelines` in parallel using [rachis-cli](xref:rachis-news-target#term-rachis-cli) and [QIIME 2's Python 3 API](<xref:rachis-news-target#term-python 3 api>).
 
 ````{admonition} Reminder
 :class: tip
@@ -20,7 +20,7 @@ conda activate using-qiime2
 ```
 ````
 
-## q2cli
+## rachis-cli
 
 Review the help text for a QIIME 2 `Pipeline`.
 Pay special attention to the usage examples at the bottom of the help text.

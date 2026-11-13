@@ -34,13 +34,13 @@ A couple of examples of workshop series that have been running for multiple year
 
 ```{note}
 We're in the process of updating our workshop listing, previously at `https://workshops.qiime2.org`.
-When the new page goes live, [we'll provide instructions](https://github.com/caporaso-lab/using-qiime2/issues/24) for adding your workshop to the list.
+When the new page goes live, [we'll provide instructions](https://github.com/rachis-org/using-qiime2/issues/24) for adding your workshop to the list.
 ```
 
 ## Build a plugin
 
 If you're a developer and want to add functionality to the QIIME 2 ecosystem, consider creating a plugin.
-You can find detailed documentation in [*Developing with QIIME 2*](https://develop.qiime2.org) on [how to build a plugin](https://develop.qiime2.org/en/latest/plugins/tutorials/intro.html), [how to have it listed on the QIIME 2 Library](https://develop.qiime2.org/en/latest/plugins/how-to-guides/distribute-on-library.html), [tips on how to publicize it](https://develop.qiime2.org/en/latest/plugins/how-to-guides/publicize.html), and more.
+You can find detailed documentation in [*Developing with `rachis`*](https://develop.rachis.org) on [how to build a plugin](https://develop.rachis.org/en/latest/plugins/tutorials/intro.html), [how to have it listed on rachis-library](https://develop.rachis.org/en/latest/plugins/how-to-guides/distribute-on-library.html), [tips on how to publicize it](https://develop.rachis.org/en/latest/plugins/how-to-guides/publicize.html), and more.
 
 For the sake of efficiency, QIIME 2 functionality is intentionally decentralized.
 It's generally much quicker to get your tools out there if you're building and distributing your own plugins as opposed to adding functionality to other people's plugins.
@@ -62,8 +62,8 @@ Creating and sharing things that you find useful is a great way to get involved 
 Just be sure that what you're sharing is reliable, and be responsive to questions you get.
 
 ```{note}
-We're in the process of updating the QIIME 2 Library to contain a catalog of documentation.
-When that functionality goes live, [we'll provide instructions](https://github.com/caporaso-lab/using-qiime2/issues/25) for adding your documentation to the catalog.
+We're in the process of updating rachis-library to contain a catalog of documentation.
+When that functionality goes live, [we'll provide instructions](https://github.com/rachis-org/using-qiime2/issues/25) for adding your documentation to the catalog.
 ```
 
 ## Thank you!

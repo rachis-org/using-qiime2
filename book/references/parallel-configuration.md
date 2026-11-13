@@ -141,7 +141,7 @@ action_name = "tpool"
 (view-parsl-configuration)=
 ### Viewing the current configuration
 
-Using [q2cli](xref:rachis-news-target#term-q2cli), you can see your current `qiime2_config.toml` file by running:
+Using [rachis-cli](xref:rachis-news-target#term-rachis-cli), you can see your current `qiime2_config.toml` file by running:
 
 ```shell
 qiime info --config-level 2
@@ -160,10 +160,10 @@ When QIIME 2 needs configuration information, the following precedence order is 
 If no configuration is found after checking those four locations, QIIME 2 writes a default configuration file to `$CONDA_PREFIX/etc/qiime2_config.toml` and uses that.
 This implies that after your first time running QIIME 2 in parallel without a config in at least one of the first 3 locations, the path referenced in step 4 will exist and contain a configuration file.
 
-Alternatively, when using [q2cli](xref:rachis-news-target#term-q2cli), you can provide a specific configuration for use in configuring Parsl using the `--parallel-config` option.
+Alternatively, when using [rachis-cli](xref:rachis-news-target#term-rachis-cli), you can provide a specific configuration for use in configuring Parsl using the `--parallel-config` option.
 If provided, this overrides the priority order above.
 
-Similarly, when using the [Python 3 API](xref:rachis-news-target#term-python 3 API), you can provide a specific configuration by passing a `parsl.Config` object into your `ParallelConfig` context manager.
+Similarly, when using the [Python 3 API](<xref:rachis-news-target#term-python 3 api>), you can provide a specific configuration by passing a `parsl.Config` object into your `ParallelConfig` context manager.
 
 ````{admonition} user_config_dir and site_config_dir
 :class: note
@@ -194,7 +194,7 @@ If you are running on an HPC but only using a single node, you can just sbatch t
 ````
 
 Parsl supports a large number of compute environments via its [providers](https://parsl.readthedocs.io/en/stable/reference.html#providers).
-The HPC cluster used by the QIIME 2 Framework development team, for example, uses [Slurm](https://slurm.schedmd.com/documentation.html).
+The HPC cluster used by the `rachis` development team, for example, uses [Slurm](https://slurm.schedmd.com/documentation.html).
 As such, we will give an example here of configuring a QIIME 2 pipeline to run in parallel on a Slurm based HPC cluster using Parsl's SlurmProvider.
 
 This is what a QIIME 2 config for running on Slurm looks like at a high level.

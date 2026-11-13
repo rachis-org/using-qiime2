@@ -1,16 +1,16 @@
 version: 1
 project:
-  title: Using QIIME 2
+  title: Using rachis
   copyright: '2025'
   exclude:
     - _build
     - Thumbs.db
     - .DS_Store
     - '**.ipynb_checkpoints'
-  github: caporaso-lab/using-qiime2
+  github: rachis-org/using-qiime2
   references:
     rachis-news-target: https://news.rachis.org/en/latest/
-    rachis-library-target: https://library.qiime2.org
+    rachis-library-target: https://library.rachis.org
   exports:
     - format: pdf
       template: plain_latex_book

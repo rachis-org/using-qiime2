@@ -123,7 +123,7 @@ qiime tools cache-status --cache my-cache
 ````
 
 ````{tab-item} Python 3 API
-The `cache-status` command in q2cli (i.e., the command line interface equivalent of this command) is currently the easiest way to get information about what's in a cache.
+The `cache-status` command in rachis-cli (i.e., the command line interface equivalent of this command) is currently the easiest way to get information about what's in a cache.
 You can access similar information through the Cache API.
 ```python
 cache.get_keys()

@@ -1,17 +1,17 @@
 (view-visualizations)=
 # How to view Visualizations
 
-## QIIME 2 View
+## rachis-view
 
-QIIME 2 visualizations can be loaded at [QIIME 2 View](https://view.qiime2.org).
+QIIME 2 visualizations can be loaded at [rachis-view](https://view.rachis.org).
 
 ```{admonition} Video
-[This video](https://t.co/eJbm03cnSa) on the QIIME 2 YouTube channel illustrates how to use QIIME 2 View.
+[This video](https://t.co/eJbm03cnSa) on the QIIME 2 YouTube channel illustrates how to use rachis-view.
 ```
 
-## q2cli
+## rachis-cli
 
-If you're using [q2cli](xref:rachis-news-target#term-q2cli) on a computer with an active display (i.e., not one that you're connected to over ssh), you should be able to view your visualization by calling `qiime tools view`.
+If you're using [rachis-cli](xref:rachis-news-target#term-rachis-cli) on a computer with an active display (i.e., not one that you're connected to over ssh), you should be able to view your visualization by calling `qiime tools view`.
 
 ## Jupyter Notebooks: Experimental
 
