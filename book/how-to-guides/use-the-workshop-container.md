@@ -1,19 +1,13 @@
 (workshop-container)=
 # How to use the QIIME 2 workshop container
 
+
 ````{margin}
-```{admonition} Video
+```{admonition} Teaching workshops
 :class: tip
-The first ~15 minutes of [this video](https://www.youtube.com/watch?v=-NrzA8BcQxQ) illustrate interacting with our workshop container from a recent QIIME 2 workshop.
-The specific quay.io URLs referenced in the video should work, but referring to the URLs referenced below will ensure that you're using the most recent workshop containers.
+Find some tips and resources for teaching workshops [here](#teach-a-workshop).
 ```
 ````
-
-```{warning}
-This document covers use of the QIIME 2 workshops containers, which were released for the first time with QIIME 2 2024.10.
-Because this is relatively new functionality (as of October 2024) be sure to test your container before relying on it for a workshop.
-Reach out on the [QIIME 2 Forum](https://forum.qiime2.org) if you run into questions or issues.
-```
 
 Using a QIIME 2 workshop container will enable you (or your students) to use QIIME 2 on the command line or through Jupyter Lab in a containerized environment that should be consistent across different host operating systems (i.e., whether you're running on macOS, Linux, or Windows).
 
@@ -30,6 +24,16 @@ Podman also doesn't require that you have root/admin access on the computer wher
 
 You can find a perspective on the differences between the two from the developers of Podman [here](https://www.redhat.com/en/topics/containers/what-is-podman#podman-vs-docker).
 ```
+
+````{margin}
+```{admonition} Video
+:class: tip
+The first ~15 minutes of [this video](https://www.youtube.com/watch?v=-NrzA8BcQxQ) illustrate interacting with our workshop container from a 2024 QIIME 2 workshop.
+Some things have been improved since then - for example, you can now view [Visualizations](xref:rachis-news-target#term-visualization) by double-clicking them in Jupyter Lab file viewer - but the general idea is similar.
+
+The specific quay.io URLs referenced in the video should work, but referring to the URLs referenced below will ensure that you're using the most recent workshop containers.
+```
+````
 
 (pull-workshop-image)=
 ## Pull the container image
@@ -93,17 +97,17 @@ You can download the Markdown source (`.md` file) for this page above (click the
 ## Create a data storage volume
 
 Next, we create a volume that will be used to store any data we generate during our analysis.
-Data that you create in your container will persist and be available the next time you start the container.
+Data that you create in this volume will persist and be available the next time you start the container.
 
 `````{tab-set}
 ````{tab-item} Docker
 ```shell
-docker volume create qiime2-workshop
+docker volume create workshop-data
 ```
 ````
 ````{tab-item} Podman
 ```shell
-podman volume create qiime2-workshop
+podman volume create workshop-data
 ```
 ````
 `````
@@ -120,8 +124,8 @@ Next, we'll start the container.
 docker container run \
   -itd \
   --rm \
-  -v qiime2-workshop:/home/qiime2 \
-  --name qiime2-workshop \
+  -v workshop-data:/home/qiime2/data \
+  --name workshop-container \
   -p 8889:8888 \
   quay.io/qiime2/<distribution>-workshop:<epoch>
 ```
@@ -132,8 +136,8 @@ docker container run \
 docker container run \
   -itd \
   --rm \
-  -v qiime2-workshop:/home/qiime2 \
-  --name qiime2-workshop \
+  -v workshop-data:/home/qiime2/data \
+  --name workshop-container \
   -p 8889:8888 \
   --platform "linux/amd64" \
   quay.io/qiime2/<distribution>-workshop:<epoch>
@@ -145,8 +149,8 @@ docker container run \
 podman container run \
   -itd \
   --rm \
-  -v qiime2-workshop:/home/qiime2 \
-  --name qiime2-workshop \
+  -v workshop-data:/home/qiime2/data \
+  --name workshop-container \
   -p 8889:8888 \
   quay.io/qiime2/<distribution>-workshop:<epoch>
 ```
@@ -157,8 +161,8 @@ podman container run \
 podman container run \
   -itd \
   --rm \
-  -v qiime2-workshop:/home/qiime2 \
-  --name qiime2-workshop \
+  -v workshop-data:/home/qiime2/data/data \
+  --name workshop-container \
   -p 8889:8888 \
   --platform "linux/amd64" \
   quay.io/qiime2/<distribution>-workshop:<epoch>
@@ -178,7 +182,17 @@ This will open a Jupyter Lab window in your web browser.
 In the Jupyter Lab window, click the *Terminal* button toward the bottom right.
 (Look for a block box with a `$` symbol in it.)
 
-You'll then have command line access to QIIME 2.
+You'll then have command line access to the `rachis` distribution that you installed.
+
+````{margin}
+```{admonition} The rachis command.
+:class: tip
+The commands in this section are illustrated using the [`rachis`](xref:rachis-news-target#term-rachis) command.
+This command works across all [distributions](xref:rachis-news-target#term-distribution), so is presented here for generality of the instructions.
+If you're working in [QIIME 2](xref:rachis-news-target#term-qiime2), you can alternatively call `qiime` (e.g., `qiime info`), and if you're working in [MOSHPIT](xref:rachis-news-target#term-moshpit) you can alternatively call `mosh` (e.g., `mosh info`).
+`qiime` and `mosh` are aliases of `rachis`.
+```
+````
 
 In the terminal environment, run the following command:
 
@@ -219,13 +233,13 @@ When you're no longer using the container, you can stop it as follows:
 `````{tab-set}
 ````{tab-item} Docker
 ```shell
-docker container stop qiime2-workshop
+docker container stop workshop-container
 ```
 ````
 
 ````{tab-item} Podman
 ```shell
-podman container stop qiime2-workshop
+podman container stop workshop-container
 ```
 ````
 `````

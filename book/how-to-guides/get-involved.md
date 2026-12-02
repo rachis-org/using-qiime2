@@ -1,12 +1,12 @@
 (how-to-get-involved)=
-# How to get involved in the QIIME 2 community
+# How to get involved
 
-There are many ways to get involved in the QIIME 2 community, and these approaches span different skill sets: you don't have to be a software developer to get involved!
+There are many ways to get involved in the QIIME 2, MOSHPIT, and `rachis` communities, and these approaches span different skill sets: you don't have to be a software developer to get involved!
 Here are some recommendations.
 
 ## Become active on the QIIME 2 Forum
 
-["The Forum"](https://forum.qiime2.org) is the hub of the QIIME 2 community, and getting involved generally starts there.
+["The Forum"](https://forum.qiime2.org) is the hub of the QIIME 2, MOSHPIT, and `rachis` communities, and getting involved generally starts there.
 Start by answering questions in areas that are relevant to your expertise.
 
 Additionally, if the team that you work on (if applicable) has built existing tools that are in use by the community, consider stewarding those if there isn't already an active maintainer.
@@ -19,30 +19,29 @@ That could include:
 
 ## Teach a workshop
 
-Anyone can teach a QIIME 2 workshop.
-To make it easier, we created and maintain a workshop version of our Docker containers.
-You can find instructions on how to use this in [](#workshop-container).
+Anyone can teach a workshop on QIIME 2, MOSHPIT, or `rachis`, and we're happy to help you promote yours.
+To make it easier, we created and maintain a workshop version of our Docker containers, and its use is illustrated in [*Microbiome marker gene analysis with QIIME 2: the "gut-to-soil microbiome axis" tutorial*](https://doi.org/10.5281/zenodo.23237291).
+You can find detailed instructions on how to use this in [](#workshop-container).
 You can also find full video courses on QIIME 2 on our [YouTube channel](https://youtube.com/qiime2) - feel free to reference those and/or reuse any content (just be sure to attribute it to the creator as necessary).
 
 It's never too early to start teaching what you know, and it's a fantastic way to solidify your knowledge and build your skill set.
 If you've never done something like this before, start small: for example, present to other students in your cohort, or to your lab group.
 From there, you can go bigger: your department, university, or local region.
-If you want to reach a really big audience, consider doing this online and/or creating a video or video series.[^online-workshops]
+If you want to reach a really big audience, consider [doing this online](https://doi.org/10.1371/journal.pcbi.1009056) and/or creating a video or video series.
 If you're allowing others to register for your workshop, please consider posting about it on the QIIME 2 Forum.
 
+You can find a slide deck that describes a recent workshop [here](https://cv.caplab.dev/mowma), and a paper about online workshops that were run by the QIIME 2 team [here](https://doi.org/10.1371/journal.pcbi.1009056).
 A couple of examples of workshop series that have been running for multiple years and were advertised on the QIIME 2 Forum are [Metabarcoding in Microbial Ecology](https://forum.qiime2.org/t/online-course-metabarcoding-in-microbial-ecology-feb-2025/31362) and [ISB Virtual Microbiome Series](https://forum.qiime2.org/t/course-announcement-2023-isb-virtual-microbiome-series/27656).
 
-```{note}
-We're in the process of updating our workshop listing, previously at `https://workshops.qiime2.org`.
-When the new page goes live, [we'll provide instructions](https://github.com/rachis-org/using-qiime2/issues/24) for adding your workshop to the list.
-```
+You can find a list of workshops that we've previously run at https://library.rachis.org/workshops.
+To add your workshop to the list, you can submit a pull request adding it to [this file](https://github.com/qiime2/library-catalog/blob/main/workshops/index.yml) or reach out on the QIIME 2 Forum requesting that we add it to the list.
 
 ## Build a plugin
 
-If you're a developer and want to add functionality to the [`rachis`](xref:rachis-news-target#term-rachis) ecosystem, consider creating a plugin.
+If you're a developer and want to add functionality to the [`rachis`](xref:rachis-news-target#term-rachis) ecosystem, including QIIME 2 or MOSHPIT, consider creating a plugin.
 You can find detailed documentation in [*Developing with `rachis`*](https://develop.rachis.org) on [how to build a plugin](https://develop.rachis.org/en/latest/plugins/tutorials/intro.html), [how to have it listed on rachis-library](https://develop.rachis.org/en/latest/plugins/how-to-guides/distribute-on-library.html), [tips on how to publicize it](https://develop.rachis.org/en/latest/plugins/how-to-guides/publicize.html), and more.
 
-For the sake of efficiency, `rachis` functionality is intentionally decentralized.
+For the sake of development efficiency, `rachis` functionality is intentionally and increasingly decentralized.
 It's generally much quicker to get your tools out there if you're building and distributing your own plugins as opposed to adding functionality to other people's plugins.
 If you're building your own, you're in charge of when it's ready to go out to users; if you're contributing to someone else's plugin, their code review schedule may be a bottleneck for you.
 
@@ -61,14 +60,10 @@ For examples of the other types of content or tools created as contributions to 
 Creating and sharing things that you find useful is a great way to get involved in the community and to connect with others with similar interests.
 Just be sure that what you're sharing is reliable, and be responsive to questions you get.
 
-```{note}
-We're in the process of updating [rachis-library](xref:rachis-news-target#term-rachis-library) to contain a catalog of documentation.
-When that functionality goes live, [we'll provide instructions](https://github.com/rachis-org/using-qiime2/issues/25) for adding your documentation to the catalog.
-```
+The [rachis-library](xref:rachis-news-target#term-rachis-library) contains a catalog of documentation at https://library.rachis.org/docs.
+To add your own, submit a pull request adding it to [this file](https://github.com/qiime2/library-catalog/blob/main/books/index.yml).
 
 ## Thank you!
 
-Thanks for your interest in getting involved in the QIIME 2 community - we couldn't do it without you!
+Thanks for your interest in getting involved in the QIIME 2, MOSHPIT, and `rachis` communities - we couldn't do it without you!
 See you on the [QIIME 2 Forum](https://forum.qiime2.org)!
-
-[^online-workshops]: For a discussion of our experience with teaching online workshops, see [Dillon *et al.* (2021)](https://doi.org/10.1371/journal.pcbi.1009056).

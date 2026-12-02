@@ -24,6 +24,9 @@ For this and other reasons, we strongly recommend that you **never include confi
 
 Instead of including confidential information in your metadata, you should encode it with variables that only authorized individuals have access to.
 For example, subject names should be replaced with anonymized subject identifiers before use with `rachis`.
+
+You can see what metadata a Result contains by viewing that Result with [`rachis-view`](xref:rachis-news-target#term-rachis-view) and selecting the `Metadata` tab.
+If you need to remove metadata that you accidentally included, you can run `rachis tools redact-metadata` on each Result that you think might contain that metadata.
 ```
 
 ```{warning}

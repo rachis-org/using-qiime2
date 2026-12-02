@@ -18,12 +18,11 @@ The [Python 3 API](xref:rachis-news-target#term-python-3-api) (previously called
 The Python 3 API supports interactive computing with `rachis` using the Python 3 programming language.
 This API is intended for advanced/technical users.
 The API is automatically generated, and its availability depends on which [plugins](xref:rachis-news-target#term-plugin) are currently installed.
-It has been optimized for use in the [Jupyter Notebook](https://jupyter.org/), which is currently our primary target for use of this API.
 The Python 3 API is a part of `rachis`; no additional software needs to be installed to use it.
 
 ## Using Python to run `rachis`
 
-We'll now explore some QIIME 2 [methods](xref:rachis-news-target#term-method) and [visualizers](xref:rachis-news-target#term-visualizer), this time in the Python interpreter instead of the command line interface.
+We'll now explore some QIIME 2 [methods](xref:rachis-news-target#term-method) and [visualizers](xref:rachis-news-target#term-visualizer) in the Python interpreter.
 First, we'll load an [`Artifact`](xref:rachis-news-target#term-artifact), in this case a feature table.
 We'll then pass that to the `q2-feature-table` plugin's `rarefy` method, which will return a new Artifact.
 
@@ -80,7 +79,7 @@ You will lose all artifact provenance in the process, because `rachis` can't tra
 You can import the `pandas.DataFrame` back into a new artifact as follows:
 
 ```python
-imported_artifact = Artifact.import_data("FeatureTable[Frequency]", df)
+>>> imported_artifact = Artifact.import_data("FeatureTable[Frequency]", df)
 ```
 
 The `rarefied_table` artifact can be passed to methods of other QIIME 2 plugins.
@@ -97,7 +96,7 @@ The resulting `Artifact` will be of type `SampleData[AlphaDiversity]`, and we ca
 016287d9    194
 017d5b5e    304
 01a38419    266
-           ... 
+           ...
 ff07e892    242
 ff30e8b0    350
 ff83cb9b    283
@@ -123,7 +122,7 @@ For example, you could develop a Python script that automatically processes file
 For instance, you could now continue your analysis and view some results on the command line as follows:
 
 ```shell
-rachis diversity alpha-group-significance \
+qiime diversity alpha-group-significance \
   --i-alpha-diversity obs_features.qza \
   --m-metadata-file sample-metadata.tsv \
   --o-visualization obs-f-group-significance.qzv
