@@ -1,21 +1,21 @@
 (parallel-configuration)=
 # Parallel Pipeline configuration
 
-QIIME 2 provides formal support for parallel computing of [Pipelines](xref:rachis-news-target#term-pipeline) through [Parsl](https://parsl.readthedocs.io/en/stable/1-parsl-introduction.html>). Running a pipeline in parallel will build out a dependency graph of all of the [Actions](xref:rachis-news-target#term-action) in the pipeline and maximally parallelize the pipeline by running as many actions at the same time as possible. How much a pipeline will benefit from parallelization will vary greatly from pipeline to pipeline.
+[`rachis`](https://rachis.org) provides formal support for parallel computing of [Pipelines](xref:rachis-news-target#term-pipeline) through [Parsl](https://parsl.readthedocs.io/en/stable/1-parsl-introduction.html>). Running a pipeline in parallel will build out a dependency graph of all of the [Actions](xref:rachis-news-target#term-action) in the pipeline and maximally parallelize the pipeline by running as many actions at the same time as possible. How much a pipeline will benefit from parallelization will vary greatly from pipeline to pipeline.
 
 ## Parsl configuration
 
 A [Parsl configuration](https://parsl.readthedocs.io/en/stable/userguide/configuring.html) tells Parsl what resources are available and how to use them, and is required to use Parsl.
 The [Parsl documentation](https://parsl.readthedocs.io/en/stable/) provides full detail on [Parsl configuration](https://parsl.readthedocs.io/en/stable/userguide/configuring.html#).
 
-In the context of QIIME 2, Parsl configuration information is maintained in a QIIME 2 configuration file.
-QIIME 2 configuration files are stored on disk in [TOML](https://toml.io/en/) files.
+In the context of [`rachis`](xref:rachis-news-target#term-rachis), Parsl configuration information is maintained in a `rachis` configuration file.
+`rachis` configuration files are stored on disk in [TOML](https://toml.io/en/) files.
 
 ### Default Parsl configuration
 
-For basic multi-processor usage, QIIME 2 writes a default configuration file the first time it's needed (e.g., if you instruct QIIME 2 to execute in parallel without a particular configuration).
+For basic multi-processor usage, `rachis` writes a default configuration file the first time it's needed (e.g., if you instruct `rachis` to execute in parallel without a particular configuration).
 
-The default `qiime2_config.toml` file, as of QIIME 2 2026.4, looks like the following:
+The default `qiime2_config.toml` file, as of `rachis` 2026.10, looks like the following:
 
 (default-parsl-configuration-file)=
 ```
@@ -30,13 +30,13 @@ max_threads = ...
 [[parsl.executors]]
 class = "HighThroughputExecutor"
 label = "default"
-max_workers = ...
+max_workers_per_node = ...
 
 [parsl.executors.provider]
 class = "LocalProvider"
 ```
 
-When this file is written to disk, the `max_threads` and `max_workers` values (represented above by `...`) are computed by QIIME 2 as one less than the CPU count on the computer where it is running (`max(psutil.cpu_count() - 1, 1)`).
+When this file is written to disk, the `max_threads` and `max_workers_per_node` values (represented above by `...`) are computed by `rachis` as one less than the CPU count on the computer where it is running (`max(psutil.cpu_count() - 1, 1)`).
 
 This configuration defines two `Executors`.
 
@@ -44,12 +44,12 @@ This configuration defines two `Executors`.
 2. The [`HighThroughputExecutor`](https://parsl.readthedocs.io/en/stable/stubs/parsl.executors.HighThroughputExecutor.html?highlight=HighThroughputExecutor) that parallelizes jobs across multiple processes.
 
 In this case, the `HighThroughputExecutor` is designated as the default by nature of it's `label` value being `default`.
-Your Parsl configuration **must** define an executor with the label `default`, and this is the executor that QIIME 2 will use to dispatch your jobs to if you do not specify an alternative.
+Your Parsl configuration **must** define an executor with the label `default`, and this is the executor that `rachis` will use to dispatch your jobs to if you do not specify an alternative.
 
 ````{admonition} The parsl.Config object
 :class: tip
 
-This Parsl configuration is ultimately read into a `parsl.Config` object internally in QIIME 2.
+This Parsl configuration is ultimately read into a `parsl.Config` object internally in `rachis`.
 The `parsl.Config` object that corresponds to the above example would look like the following:
 
 ```python
@@ -61,7 +61,7 @@ config = parsl.Config(
         ),
         HighThroughputExecutor(
             label='default',
-            max_workers=..., # will be an integer value
+            max_workers_per_node=..., # will be an integer value
             provider=LocalProvider()
         )
     ],
@@ -106,7 +106,7 @@ Parsl's `ThreadPoolExecutor` runs on a single node, so we provide a second execu
 [[parsl.executors]]
 class = "HighThroughputExecutor"
 label = "default"
-max_workers = 7
+max_workers_per_node = 7
 
 [parsl.executors.provider]
 class = "LocalProvider"
@@ -121,7 +121,7 @@ In this case, we use [`parsl.providers.LocalProvider`](https://parsl.readthedocs
 
 Another parameter to the config that we do not set but that you should definitely be aware of is `run_dir`.
 This indicates the directory that Parsl will write logging info to and it defaults to `./runinfo`.
-This means that if you run a QIIME 2 Pipeline in parallel without this parameter set, a `runinfo` directory will be created inside the directory that you ran the action from.
+This means that if you run a `rachis` Pipeline in parallel without this parameter set, a `runinfo` directory will be created inside the directory that you ran the action from.
 
 ### Mapping [Actions](xref:rachis-news-target#term-action) to executors
 
@@ -141,29 +141,29 @@ action_name = "tpool"
 (view-parsl-configuration)=
 ### Viewing the current configuration
 
-Using [q2cli](xref:rachis-news-target#term-q2cli), you can see your current `qiime2_config.toml` file by running:
+Using [rachis-cli](xref:rachis-news-target#term-rachis-cli), you can see your current `qiime2_config.toml` file by running:
 
 ```shell
-qiime info --config-level 2
+rachis info --config-level 2
 ```
 
 (qiime2-configuration-precedence)=
-### QIIME 2 configuration file precedence
+### `rachis` configuration file precedence
 
-When QIIME 2 needs configuration information, the following precedence order is followed to load a configuration file:
+When `rachis` needs configuration information, the following precedence order is followed to load a configuration file:
 
 1. The path specified in the environment variable `$QIIME2_CONFIG`.
 2. The file at `<user_config_dir>/qiime2/qiime2_config.toml`
 3. The file at `<site_config_dir>/qiime2/qiime2_config.toml`
 4. The file at `$CONDA_PREFIX/etc/qiime2_config.toml`
 
-If no configuration is found after checking those four locations, QIIME 2 writes a default configuration file to `$CONDA_PREFIX/etc/qiime2_config.toml` and uses that.
-This implies that after your first time running QIIME 2 in parallel without a config in at least one of the first 3 locations, the path referenced in step 4 will exist and contain a configuration file.
+If no configuration is found after checking those four locations, `rachis` writes a default configuration file to `$CONDA_PREFIX/etc/qiime2_config.toml` and uses that.
+This implies that after your first time running `rachis` in parallel without a config in at least one of the first 3 locations, the path referenced in step 4 will exist and contain a configuration file.
 
-Alternatively, when using [q2cli](xref:rachis-news-target#term-q2cli), you can provide a specific configuration for use in configuring Parsl using the `--parallel-config` option.
+Alternatively, when using [rachis-cli](xref:rachis-news-target#term-rachis-cli), you can provide a specific configuration for use in configuring Parsl using the `--parallel-config` option.
 If provided, this overrides the priority order above.
 
-Similarly, when using the [Python 3 API](xref:rachis-news-target#term-python 3 API), you can provide a specific configuration by passing a `parsl.Config` object into your `ParallelConfig` context manager.
+Similarly, when using the [Python 3 API](xref:rachis-news-target#term-python-3-api), you can provide a specific configuration by passing a `parsl.Config` object into your `ParallelConfig` context manager.
 
 ````{admonition} user_config_dir and site_config_dir
 :class: note
@@ -194,10 +194,10 @@ If you are running on an HPC but only using a single node, you can just sbatch t
 ````
 
 Parsl supports a large number of compute environments via its [providers](https://parsl.readthedocs.io/en/stable/reference.html#providers).
-The HPC cluster used by the QIIME 2 Framework development team, for example, uses [Slurm](https://slurm.schedmd.com/documentation.html).
-As such, we will give an example here of configuring a QIIME 2 pipeline to run in parallel on a Slurm based HPC cluster using Parsl's SlurmProvider.
+The HPC cluster used by the `rachis` development team, for example, uses [Slurm](https://slurm.schedmd.com/documentation.html).
+As such, we will give an example here of configuring a `rachis` pipeline to run in parallel on a Slurm based HPC cluster using Parsl's SlurmProvider.
 
-This is what a QIIME 2 config for running on Slurm looks like at a high level.
+This is what a `rachis` config for running on Slurm looks like at a high level.
 
 ```
 [parsl]
@@ -205,7 +205,7 @@ This is what a QIIME 2 config for running on Slurm looks like at a high level.
 [[parsl.executors]]
 class = "HighThroughputExecutor"
 label = "default"
-max_workers = ...
+max_workers_per_node = ...
 
 [parsl.executors.provider]
 class = "SlurmProvider"
@@ -244,7 +244,7 @@ In our documentation, we will break down the ones we have found most necessary.
 `exclusive`: Whether to request nodes that are free from other running jobs or not (Slurm will make sure we have access to the resources we asked for regardless of whether there are other jobs on the node).
 
 `worker_init`: Bash commands to run on the worker jobs submitted by Parsl.
- You may need to activate your QIIME 2 conda environment here.
+ You may need to activate your `rachis` conda environment here.
 
 #### Example Slurm config
 
@@ -282,7 +282,7 @@ worker_init = "module load anaconda3; conda activate qiime2-shotgun-dev;"
 
 `exclusive = false`: We don't care if there are other jobs running on the nodes we use.
 
-`worker_init = "module load anaconda3; conda activate qiime2-shotgun-dev;"`: Activate the necessary QIIME 2 conda environment for each worker job.
+`worker_init = "module load anaconda3; conda activate qiime2-shotgun-dev;"`: Activate the necessary `rachis` conda environment for each worker job.
 
 And finally, let's take a look at those parameters given to the HighThroughputExecutor.
 
@@ -292,7 +292,7 @@ And finally, let's take a look at those parameters given to the HighThroughputEx
 `max_workers_per_node = 1`: Each compute node will only have one worker and only be able to handle one job at a time.
 
 This config will queue 10 Slurm jobs that will run for up to 10 hours each. Each job will use 20 cores and 100GB of RAM on one compute node.
-Due to the `max_workers_per_node = 1`, each of these Slurm jobs with these resources will be able to handle one QIIME 2 action at a time.
+Due to the `max_workers_per_node = 1`, each of these Slurm jobs with these resources will be able to handle one `rachis` action at a time.
 
 ### Example Slurm job
 
@@ -315,7 +315,7 @@ conda activate q2-shotgun-dev
 export TMPDIR=/scratch/<uname>/tmp
 export CACHE=/scratch/<uname>/cache
 
-qiime moshpit classify-kraken2 \
+rachis moshpit classify-kraken2 \
         --i-seqs "$CACHE:mp-demux" \
         --i-kraken2-db "$CACHE:workshop-kraken-db" \
         --p-threads 20 \
@@ -328,7 +328,7 @@ qiime moshpit classify-kraken2 \
         --verbose
 ```
 
-`classify-kraken2` is a pipeline that was written specifically to take advantage of QIIME 2's parallel capabilities.
+`classify-kraken2` is a pipeline that was written specifically to take advantage of `rachis`'s parallel capabilities.
 It requires a significant amount of compute resources to match a large number of sequences against a very large kraken database hence the large amount of RAM requested in the Parsl config, and the need to run in parallel in the first place.
 
 It will split the input sequences into `--p-num-partitions` (defaults to splitting each sample into its own partition) sets and then classify them in parallel.

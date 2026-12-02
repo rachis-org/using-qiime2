@@ -1,17 +1,17 @@
 (parallel-tutorial)=
 # Using parallel Pipeline execution
 
-QIIME 2 provides formal support for parallel computing of [Pipelines](xref:rachis-news-target#term-pipeline) through [Parsl](https://parsl.readthedocs.io/en/stable/1-parsl-introduction.html>).[^formal-informal-parallel]
-This allows for faster execution of QIIME 2 `Pipelines`, assuming the compute resources are available, by ensuring that pipeline steps that can run simultaneously do run simultaneously.
+[`rachis`](https://rachis.org) provides formal support for parallel computing of [Pipelines](xref:rachis-news-target#term-pipeline) through [Parsl](https://parsl.readthedocs.io/en/stable/1-parsl-introduction.html>).[^formal-informal-parallel]
+This allows for faster execution of [`rachis`](xref:rachis-news-target#term-rachis) `Pipelines`, assuming the compute resources are available, by ensuring that pipeline steps that can run simultaneously do run simultaneously.
 
 Parallel Pipeline execution is accessible in different ways depending on which interface you're using.
-Here we illustrate how to run `Pipelines` in parallel using [q2cli` and {term}`QIIME 2's Python 3 API](xref:rachis-news-target#term-python 3 API).
+Here we illustrate how to run `Pipelines` in parallel using [rachis-cli](xref:rachis-news-target#term-rachis-cli) and [`rachis`'s Python 3 API](xref:rachis-news-target#term-python-3-api).
 
 ````{admonition} Reminder
 :class: tip
 :label: tutorial_environment_block
 
-These examples assume that you have a QIIME 2 deployment that includes the [q2-dwq2](https://github.com/caporaso-lab/q2-dwq2) educational plugin.
+These examples assume that you have a `rachis` [deployment](xref:rachis-news-target#term-deployment) that includes the [q2-dwq2](https://github.com/caporaso-lab/q2-dwq2) educational [plugin](xref:rachis-news-target#term-plugin).
 Follow the instructions in [](#tutorial-setup) if you'd like to follow along with this tutorial.
 If you've already followed those instructions, before following this tutorial be sure to activate your conda environment as follows:
 
@@ -20,19 +20,19 @@ conda activate using-qiime2
 ```
 ````
 
-## q2cli
+## rachis-cli
 
-Review the help text for a QIIME 2 `Pipeline`.
+Review the help text for a `rachis` `Pipeline`.
 Pay special attention to the usage examples at the bottom of the help text.
 
 ```shell
-qiime dwq2 search-and-summarize --help
+rachis dwq2 search-and-summarize --help
 ```
 
-Have QIIME 2 generate example data that can be used to run the usage example.
+Have `rachis` generate example data that can be used to run the usage example.
 
 ```shell
-qiime dwq2 search-and-summarize --example-data ss-usage
+rachis dwq2 search-and-summarize --example-data ss-usage
 ```
 
 This will create a new directory for `search-and-summarize` usage example data.
@@ -51,7 +51,7 @@ On my Apple MacBook Pro (M3) it ran for approximately 6 minutes.
 ```
 
 ```shell
-qiime dwq2 search-and-summarize \
+rachis dwq2 search-and-summarize \
     --i-query-seqs query-seqs.qza \
     --i-reference-seqs reference-seqs.qza \
     --m-reference-metadata-file reference-metadata.tsv \
@@ -65,7 +65,7 @@ This will run this command in parallel using a default parallel configuration (l
 Note that the output filenames this time are adapted to **prepend `parallel-` to each file name**.
 
 ```shell
-qiime dwq2 search-and-summarize \
+rachis dwq2 search-and-summarize \
     --i-query-seqs query-seqs.qza \
     --i-reference-seqs reference-seqs.qza \
     --m-reference-metadata-file reference-metadata.tsv \
@@ -130,5 +130,5 @@ with ParallelConfig(parallel_config=c, action_executor_mapping=m):
 
 To learn how to configure Parsl for your own usage, refer to [](#parallel-configuration).
 
-[^formal-informal-parallel]: QIIME 2 [Actions](xref:rachis-news-target#term-action) can provide formal (i.e., Parsl-based) or informal (e.g., multi-threaded execution of a third party program) parallel computing support.
+[^formal-informal-parallel]: `rachis` [Actions](xref:rachis-news-target#term-action) can provide formal (i.e., Parsl-based) or informal (e.g., multi-threaded execution of a third party program) parallel computing support.
  To learn more about the distinction, see [](#types-of-parallel-support).
