@@ -29,7 +29,7 @@ Instead of including confidential information in your metadata, you should encod
 For example, subject names should be replaced with anonymized subject identifiers before use with `rachis`.
 
 You can see what metadata a Result contains by viewing that Result with [rachis-view](xref:rachis-news-target#term-rachis-view) and selecting the *Metadata* tab.
-If you need to remove metadata that you accidentally included, you can run `rachis tools redact-metadata` on each Result that you think might contain that metadata.
+If you need to remove metadata that you accidentally included, you can run `rachis tools redact-metadata`, which writes a copy of the Result with all of its metadata removed, on each Result that you think might contain that metadata.
 ```
 
 ```{warning}
