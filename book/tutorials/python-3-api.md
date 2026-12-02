@@ -22,7 +22,7 @@ The Python 3 API is a part of `rachis`; no additional software needs to be insta
 
 ## Using Python to run `rachis`
 
-We'll now explore some QIIME 2 [methods](xref:rachis-news-target#term-method) and [visualizers](xref:rachis-news-target#term-visualizer) in the Python interpreter.
+We'll now explore some QIIME 2 [actions](xref:rachis-news-target#term-action) in the Python interpreter.
 First, we'll load an [`Artifact`](xref:rachis-news-target#term-artifact), in this case a feature table.
 We'll then pass that to the `q2-feature-table` plugin's `rarefy` method, which will return a new Artifact.
 
@@ -30,7 +30,7 @@ We'll then pass that to the `q2-feature-table` plugin's `rarefy` method, which w
 >>> from qiime2.plugins import feature_table
 >>> from qiime2 import Artifact
 >>> unrarefied_table = Artifact.load('table.qza')
->>> rarefy_result = feature_table.methods.rarefy(table=unrarefied_table, sampling_depth=9614)
+>>> rarefy_result = feature_table.actions.rarefy(table=unrarefied_table, sampling_depth=9614)
 >>> rarefied_table = rarefy_result.rarefied_table
 ```
 
@@ -88,7 +88,7 @@ The resulting `Artifact` will be of type `SampleData[AlphaDiversity]`, and we ca
 
 ```python
 >>> from qiime2.plugins import diversity
->>> alpha_result = diversity.pipelines.alpha(table=rarefied_table, metric='observed_features')
+>>> alpha_result = diversity.actions.alpha(table=rarefied_table, metric='observed_features')
 >>> alpha_diversity = alpha_result.alpha_diversity
 >>> alpha_diversity.view(pd.Series)
 00b62637    424
