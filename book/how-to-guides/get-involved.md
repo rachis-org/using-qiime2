@@ -17,6 +17,7 @@ That could include:
 - Formally deprecating tools if your team no longer thinks they're relevant, or if they're in a non-working state and aren't maintained any longer.
  This usually includes adding a prominent note to the tool's website or code repository to help new users who stumble on it avoid wasting time ([here's an example](https://github.com/mortonjt/q2-ancombc/blob/main/README.md)).
 
+(teach-a-workshop)=
 ## Teach a workshop
 
 Anyone can teach a workshop on QIIME 2, MOSHPIT, or `rachis`, and we're happy to help you promote yours.
@@ -50,7 +51,7 @@ You can find additional notes about contributing code in the [Contributing Guide
 ## Create and share documentation, or something else that can help other users
 
 Documentation created by users makes up some of the most highly accessed content on the QIIME 2 Forum.
-For example, as of this writing, 7 of the 10 most view posts on the Forum are documentation products led by users:
+For example, as of this writing, 7 of the 10 most viewed posts on the Forum are documentation products led by users:
 
 ```{image} ../_static/2025.03.03-top-forum-posts.png
 :alt: List of top posts on the QIIME 2 Forum as of 3 March 2025.

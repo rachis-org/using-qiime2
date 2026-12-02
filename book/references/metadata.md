@@ -15,17 +15,20 @@ The following sections describe the formatting requirements for `rachis` metadat
 There is no universal standard for TSV files.
 It is important to adhere to the requirements described in this document to understand how `rachis` will interpret your metadata file's contents.
 
+% The warning below is reused by label: validate-metadata.md embeds it ({embed} #metadata-confidential-warning),
+% and other sites can embed it with an xref to this book. Keep the label when editing it.
 ```{admonition} Warning: Do not include confidential information in your metadata.
 :class: warning
-`rachis` goes to great lengths to ensure that your bioinformatics workflow will be reproducible.
-This includes recording information about your analysis inside of your Results' data provenance, and the recorded information includes metadata that you provided to run specific commands.
+:label: metadata-confidential-warning
+[`rachis`](xref:rachis-news-target#term-rachis), and tools that build on it like [QIIME 2](xref:rachis-news-target#term-qiime-2) and [MOSHPIT](xref:rachis-news-target#term-moshpit), go to great lengths to ensure that your bioinformatics workflow will be reproducible.
+This includes recording information about your analysis inside of your [Results'](xref:rachis-news-target#term-result) [data provenance](xref:rachis-news-target#term-data-provenance), and the recorded information includes [metadata](xref:rachis-news-target#term-metadata) that you provided to run specific commands.
 For this and other reasons, we strongly recommend that you **never include confidential information, such as Personally Identifying Information (PII), in your `rachis` metadata**.
 **Because `rachis` stores metadata in your data provenance, confidential information that you use in a `rachis` analysis will persist in downstream Results.**
 
 Instead of including confidential information in your metadata, you should encode it with variables that only authorized individuals have access to.
 For example, subject names should be replaced with anonymized subject identifiers before use with `rachis`.
 
-You can see what metadata a Result contains by viewing that Result with [`rachis-view`](xref:rachis-news-target#term-rachis-view) and selecting the `Metadata` tab.
+You can see what metadata a Result contains by viewing that Result with [rachis-view](xref:rachis-news-target#term-rachis-view) and selecting the *Metadata* tab.
 If you need to remove metadata that you accidentally included, you can run `rachis tools redact-metadata` on each Result that you think might contain that metadata.
 ```
 

@@ -122,7 +122,7 @@ Note the fingerprint so you can provide it as input when signing [Results](xref:
 ## Signing a Result
 
 Using your [keypair fingerprint](obtain-keypair-fingerprint), you can create a new [Signature](xref:rachis-news-target#term-signature) annotation to sign [Results](xref:rachis-news-target#term-result).
-Note that only [Results](xref:rachis-news-target#term-result) created with QIIME 2 version 2025.4 (or newer) can be signed.
+Note that only [Results](xref:rachis-news-target#term-result) created with `rachis` 2025.4 (or newer) can be signed.
 
 Below is the workflow for signing an example [Result](xref:rachis-news-target#term-result) (`my-result.qza`) with an example keypair fingerprint.
 

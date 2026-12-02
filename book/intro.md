@@ -123,4 +123,4 @@ Initial support for the development of QIIME 2 was provided through a [grant](ht
 
  <p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="https://use.rachis.org">Using <code>rachis</code></a> led by <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://www.caplab.dev">Greg Caporaso</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">CC BY-NC-ND 4.0.</p>
 
-[^1]: *Using QIIME 2* will soon be renamed *Using rachis*, to reflect [the recent rebrand of the QIIME 2 Framework](xref:rachis-news-target#q2f-transition).
+[^1]: This book was called *Using QIIME 2* until it was renamed to reflect [the 2025 rebrand of the QIIME 2 Framework as `rachis`](xref:rachis-news-target#q2f-transition).

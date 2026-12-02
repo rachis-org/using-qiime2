@@ -15,7 +15,7 @@ In the context of `rachis`, Parsl configuration information is maintained in a `
 
 For basic multi-processor usage, `rachis` writes a default configuration file the first time it's needed (e.g., if you instruct `rachis` to execute in parallel without a particular configuration).
 
-The default `qiime2_config.toml` file, as of QIIME 2 2026.4, looks like the following:
+The default `qiime2_config.toml` file, as of `rachis` 2026.10, looks like the following:
 
 (default-parsl-configuration-file)=
 ```

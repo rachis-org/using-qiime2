@@ -112,7 +112,7 @@ Finally, we can save our `Artifacts` as `.qza` files and exit the interpreter as
 'rare.qza'
 >>> alpha_diversity.save('obs_features.qza')
 'obs_features.qza'
->>> exit
+>>> exit()
 ```
 
 ## Combining interfaces

@@ -17,6 +17,11 @@ Install the most recent release version of the *Tiny Distribution* using the [in
 
 You can now activate the environment you just created using `conda activate`, as described in the installation instructions.
 
+````{margin}
+```{include} ../_snippets/rachis-command-tip.md
+```
+````
+
 To test your environment, run:
 
 ```bash
