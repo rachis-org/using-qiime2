@@ -1,12 +1,12 @@
 (how-to-get-involved)=
 # How to get involved
 
-There are many ways to get involved in the QIIME 2, MOSHPIT, and `rachis` communities, and these approaches span different skill sets: you don't have to be a software developer to get involved!
+There are many ways to get involved in the [QIIME 2](https://qiime2.org), [MOSHPIT](https://moshpit.qiime2.org), and [`rachis`](https://rachis.org) communities, and these approaches span different skill sets: you don't have to be a software developer to get involved!
 Here are some recommendations.
 
 ## Become active on the QIIME 2 Forum
 
-["The Forum"](https://forum.qiime2.org) is the hub of the QIIME 2, MOSHPIT, and `rachis` communities, and getting involved generally starts there.
+["The Forum"](https://forum.qiime2.org) is the hub of the [QIIME 2](xref:rachis-news-target#term-qiime-2), [MOSHPIT](xref:rachis-news-target#term-moshpit), and [`rachis`](xref:rachis-news-target#term-rachis) communities, and getting involved generally starts there.
 Start by answering questions in areas that are relevant to your expertise.
 
 Additionally, if the team that you work on (if applicable) has built existing tools that are in use by the community, consider stewarding those if there isn't already an active maintainer.
@@ -39,7 +39,7 @@ To add your workshop to the list, you can submit a pull request adding it to [th
 
 ## Build a plugin
 
-If you're a developer and want to add functionality to the [`rachis`](xref:rachis-news-target#term-rachis) ecosystem, including QIIME 2 or MOSHPIT, consider creating a plugin.
+If you're a developer and want to add functionality to the `rachis` ecosystem, including QIIME 2 or MOSHPIT, consider creating a [plugin](xref:rachis-news-target#term-plugin).
 You can find detailed documentation in [*Developing with `rachis`*](https://develop.rachis.org) on [how to build a plugin](https://develop.rachis.org/en/latest/plugins/tutorials/intro.html), [how to have it listed on rachis-library](https://develop.rachis.org/en/latest/plugins/how-to-guides/distribute-on-library.html), [tips on how to publicize it](https://develop.rachis.org/en/latest/plugins/how-to-guides/publicize.html), and more.
 
 For the sake of development efficiency, `rachis` functionality is intentionally and increasingly decentralized.

@@ -1,11 +1,11 @@
 (pipeline-resumption)=
 # How to resume failed Pipeline runs
 
-If a [Pipeline](xref:rachis-news-target#term-pipeline) fails at some point during its execution, and you rerun it, [`rachis`](xref:rachis-news-target#term-rachis) can attempt to reuse the results that were calculated by the `Pipeline` before it failed.
+If a [Pipeline](xref:rachis-news-target#term-pipeline) fails at some point during its execution, and you rerun it, [`rachis`](https://rachis.org) can attempt to reuse the results that were calculated by the `Pipeline` before it failed.
 
 ## Pipeline resumption through the command line interface (CLI)
 
-By default, when you run a [Pipeline](xref:rachis-news-target#term-pipeline) on the CLI, `rachis` will create a pool in its cache (either the default cache, or the cache specified using the `--use-cache` parameter).
+By default, when you run a [Pipeline](xref:rachis-news-target#term-pipeline) on the CLI, [`rachis`](xref:rachis-news-target#term-rachis) will create a pool in its cache (either the default cache, or the cache specified using the `--use-cache` parameter).
 This pool will named based on the scheme: `recycle_<plugin>_<action>_<sha1('plugin_action')>`.
 This pool will store all intermediate [Results](xref:rachis-news-target#term-result) created by the [Pipeline](xref:rachis-news-target#term-pipeline).
 

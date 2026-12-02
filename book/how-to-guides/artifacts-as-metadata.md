@@ -1,7 +1,7 @@
 (view-artifacts-as-metadata)=
 # How to use Artifacts as Metadata
 
-In addition to TSV metadata files, [`rachis`](xref:rachis-news-target#term-rachis) also supports viewing some kinds of artifacts as metadata.
+In addition to TSV [metadata](xref:rachis-news-target#term-metadata) files, [`rachis`](https://rachis.org) also supports viewing some kinds of [artifacts](xref:rachis-news-target#term-artifact) as metadata.
 An example of this is artifacts of type `SampleData[AlphaDiversity]`.
 
 To get started with understanding artifacts as metadata, first download an example artifact:

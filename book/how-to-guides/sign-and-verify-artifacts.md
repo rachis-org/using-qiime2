@@ -27,7 +27,7 @@ The public key can be shared publicly.
 :class: dropdown
 
 While installing and using GPG directly on your own machine is safe and recommended, distributing GPG through our Conda environments would require us (as software maintainers) to rely on additional third-party wrappers and distribution channels of GPG.
-These added layers could expose the [`rachis`](xref:rachis-news-target#term-rachis) [Distribution](xref:rachis-news-target#term-distribution) process to potential supply-chain or man-in-the-middle attacks whereby the software you (and we) think you're installing is not actually that software.
+These added layers could expose the [`rachis`](https://rachis.org) [Distribution](xref:rachis-news-target#term-distribution) process to potential supply-chain or man-in-the-middle attacks whereby the software you (and we) think you're installing is not actually that software.
 Because our signature functionality is intended to support secure use of Results, we ask users to install GPG directly from trusted system package sources to minimize risk.
 ```
 
@@ -122,7 +122,7 @@ Note the fingerprint so you can provide it as input when signing [Results](xref:
 ## Signing a Result
 
 Using your [keypair fingerprint](obtain-keypair-fingerprint), you can create a new [Signature](xref:rachis-news-target#term-signature) annotation to sign [Results](xref:rachis-news-target#term-result).
-Note that only [Results](xref:rachis-news-target#term-result) created with `rachis` 2025.4 (or newer) can be signed.
+Note that only [Results](xref:rachis-news-target#term-result) created with [`rachis`](xref:rachis-news-target#term-rachis) 2025.4 (or newer) can be signed.
 
 Below is the workflow for signing an example [Result](xref:rachis-news-target#term-result) (`my-result.qza`) with an example keypair fingerprint.
 

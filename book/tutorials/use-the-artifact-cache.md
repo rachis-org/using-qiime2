@@ -1,10 +1,10 @@
 (artifact-cache-tutorial)=
 # Using an Artifact Cache
 
-An artifact cache allows users to have finer control over where and how [`rachis`](xref:rachis-news-target#term-rachis) [Results](xref:rachis-news-target#term-result) are stored on disk.
+An artifact cache allows users to have finer control over where and how [`rachis`](https://rachis.org) [Results](xref:rachis-news-target#term-result) are stored on disk.
 
 Artifact caches serve two primary purposes:
-1. Providing the user with control over where `rachis` stores its working (temporary) files.
+1. Providing the user with control over where [`rachis`](xref:rachis-news-target#term-rachis) stores its working (temporary) files.
 2. Avoiding the overhead of unzipping `rachis` `Results` every time they're used.
 
 Users can create and interact with artifact caches via both the Python API and the CLI.

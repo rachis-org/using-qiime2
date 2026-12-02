@@ -2,10 +2,10 @@
 # Using the Python 3 API
 
 :::{note}
-This tutorial uses plugins from the [QIIME 2](https://qiime2.org) distribution (`q2-feature-table` and `q2-diversity`), rather than the *Tiny Distribution* used in the other tutorials in *Using `rachis`*.
-To follow along, install the most recent release of QIIME 2 using the [instructions on rachis-library](https://library.rachis.org/quickstart/qiime2).
+This tutorial uses plugins from the [QIIME 2](https://qiime2.org) [distribution](xref:rachis-news-target#term-distribution) (`q2-feature-table` and `q2-diversity`), rather than the *Tiny Distribution* used in the other tutorials in *Using `rachis`*.
+To follow along, install the most recent release of [QIIME 2](xref:rachis-news-target#term-qiime-2) using the [instructions on rachis-library](https://library.rachis.org/quickstart/qiime2).
 
-The feature table and sample metadata of the gut-to-soil study ([Meilander et al.](https://doi.org/10.1093/ismeco/ycaf089)) are used here.
+The feature table and [sample metadata](xref:rachis-news-target#term-sample-metadata) of the gut-to-soil study ([Meilander et al.](https://doi.org/10.1093/ismeco/ycaf089)) are used here.
 Download them from the study's Zenodo record as follows:
 
 ```shell
@@ -14,8 +14,8 @@ wget -O sample-metadata.tsv 'https://zenodo.org/records/15390940/files/gut-to-so
 ```
 :::
 
-The [Python 3 API](xref:rachis-news-target#term-python-3-api) (previously called the Artifact API) is a Python 3 application programming interface (API) for [`rachis`](xref:rachis-news-target#term-rachis).
-The Python 3 API supports interactive computing with `rachis` using the Python 3 programming language.
+The [Python 3 API](xref:rachis-news-target#term-python-3-api) (previously called the Artifact API) is a Python 3 application programming interface (API) for [`rachis`](https://rachis.org).
+The Python 3 API supports interactive computing with [`rachis`](xref:rachis-news-target#term-rachis) using the Python 3 programming language.
 This API is intended for advanced/technical users.
 The API is automatically generated, and its availability depends on which [plugins](xref:rachis-news-target#term-plugin) are currently installed.
 The Python 3 API is a part of `rachis`; no additional software needs to be installed to use it.
@@ -24,7 +24,7 @@ The Python 3 API is a part of `rachis`; no additional software needs to be insta
 
 We'll now explore some QIIME 2 [actions](xref:rachis-news-target#term-action) in the Python interpreter.
 First, we'll load an [`Artifact`](xref:rachis-news-target#term-artifact), in this case a feature table.
-We'll then pass that to the `q2-feature-table` plugin's `rarefy` method, which will return a new Artifact.
+We'll then pass that to the `q2-feature-table` plugin's `rarefy` [method](xref:rachis-news-target#term-method), which will return a new Artifact.
 
 ```python
 >>> from qiime2.plugins import feature_table
@@ -69,7 +69,7 @@ dfe49b114b341451829a85ad3db7e48b	0.0	0.0	0.0	0.0	0.0
 7be8e9060944b7776dadd2d0a7445fec	0.0	0.0	0.0	0.0	0.0
 ```
 
-A powerful feature of `rachis` is that you can export different types of views from artifacts as illustrated here, then operate on the resulting data types, and import those data back into `rachis`.
+A powerful feature of `rachis` is that you can export different types of views from artifacts as illustrated here, then operate on the resulting data types, and [import](xref:rachis-news-target#term-import) those data back into `rachis`.
 This is useful if there are some operations that are available on the view's data type (e.g., the `pandas.DataFrame`) that are not available through the Python 3 API.
 
 :::{tip}

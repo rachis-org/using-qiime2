@@ -1,12 +1,12 @@
 # *Using `rachis`*
 
-**Your guide to becoming a QIIME 2 and MOSHPIT power user.**
+**Your guide to becoming a [QIIME 2](https://qiime2.org) and [MOSHPIT](https://moshpit.qiime2.org) power user.**
 
 ## Start reading here 👋
 
 :::{div}
 :class: col-body-left
-As the ecosystem of [distributions](xref:rachis-news-target#term-distribution) and [plugins](xref:rachis-news-target#term-plugin) continues to grow, it has become necessary to make a split in the documentation between general-purpose information that describes how to use [`rachis`](xref:rachis-news-target#term-rachis) ([formerly known as the QIIME 2 Framework or Q2F](xref:rachis-news-target#q2f-transition)), and how to apply the tools that build on it to achieve your data analysis goals.
+As the ecosystem of [distributions](xref:rachis-news-target#term-distribution) and [plugins](xref:rachis-news-target#term-plugin) continues to grow, it has become necessary to make a split in the documentation between general-purpose information that describes how to use [`rachis`](https://rachis.org) ([formerly known as the QIIME 2 Framework or Q2F](xref:rachis-news-target#q2f-transition)), and how to apply the tools that build on it to achieve your data analysis goals.
 :::
 
 :::{div}
@@ -17,7 +17,7 @@ As the ecosystem of [distributions](xref:rachis-news-target#term-distribution) a
 ```
 :::
 
-We know that you're interested in QIIME 2, MOSHPIT, and other `rachis`-based tools primarily for the latter - to achieve specific analysis goals related to microbiome data science - so we'll start by providing references to where you can find that information.
+We know that you're interested in [QIIME 2](xref:rachis-news-target#term-qiime-2), [MOSHPIT](xref:rachis-news-target#term-moshpit), and other `rachis`-based tools primarily for the latter - to achieve specific analysis goals related to microbiome data science - so we'll start by providing references to where you can find that information.
 Generally, the [rachis-library *Stacks*](https://library.rachis.org/docs) are the place to go to find links to all of the documentation sources.
 
 
@@ -35,7 +35,7 @@ Your best reference will be [*Developing with `rachis`*](https://develop.rachis.
 
 ### Plugin documentation
 
-Stand-alone plugins are those that are not included in existing distributions, and these will generally provide their own documentation linked from [rachis-library](https://library.rachis.org).
+[Stand-alone plugins](xref:rachis-news-target#term-stand-alone-plugin) are those that are not included in existing distributions, and these will generally provide their own documentation linked from [rachis-library](https://library.rachis.org).
 The list of these is growing, but some current (as of 28 February 2025) examples include:
 - [`q2-micom`](https://library.rachis.org/plugin/micom-dev/q2-micom)
 - [`genome-sampler`](https://library.rachis.org/plugin/caporaso-lab/genome-sampler)
@@ -54,7 +54,7 @@ These will sometimes cross distributions and stand-alone plugins, for example in
 
 So what is *Using `rachis`?*[^1]
 
-*Using `rachis`* serves as a source for you to refer to when you need to accomplish specific tasks that are general to using `rachis`.
+*Using `rachis`* serves as a source for you to refer to when you need to accomplish specific tasks that are general to using [`rachis`](xref:rachis-news-target#term-rachis).
 The distributions and plugins described above are all built on `rachis`, so *Using `rachis`* presents information that is general to all of them.
 That includes things like [using `Artifacts` as metadata](#view-artifacts-as-metadata), [replaying provenance](https://github.com/rachis-org/using-qiime2/issues/13), [creating and using an artifact cache](#artifact-cache-tutorial), [configuring](#parallel-configuration) and [using](#parallel-tutorial) our [Parsl](http://parsl-project.org/)-based parallel computing framework, and more.
 

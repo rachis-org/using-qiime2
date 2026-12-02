@@ -1,14 +1,14 @@
 (parallel-configuration)=
 # Parallel Pipeline configuration
 
-[`rachis`](xref:rachis-news-target#term-rachis) provides formal support for parallel computing of [Pipelines](xref:rachis-news-target#term-pipeline) through [Parsl](https://parsl.readthedocs.io/en/stable/1-parsl-introduction.html>). Running a pipeline in parallel will build out a dependency graph of all of the [Actions](xref:rachis-news-target#term-action) in the pipeline and maximally parallelize the pipeline by running as many actions at the same time as possible. How much a pipeline will benefit from parallelization will vary greatly from pipeline to pipeline.
+[`rachis`](https://rachis.org) provides formal support for parallel computing of [Pipelines](xref:rachis-news-target#term-pipeline) through [Parsl](https://parsl.readthedocs.io/en/stable/1-parsl-introduction.html>). Running a pipeline in parallel will build out a dependency graph of all of the [Actions](xref:rachis-news-target#term-action) in the pipeline and maximally parallelize the pipeline by running as many actions at the same time as possible. How much a pipeline will benefit from parallelization will vary greatly from pipeline to pipeline.
 
 ## Parsl configuration
 
 A [Parsl configuration](https://parsl.readthedocs.io/en/stable/userguide/configuring.html) tells Parsl what resources are available and how to use them, and is required to use Parsl.
 The [Parsl documentation](https://parsl.readthedocs.io/en/stable/) provides full detail on [Parsl configuration](https://parsl.readthedocs.io/en/stable/userguide/configuring.html#).
 
-In the context of `rachis`, Parsl configuration information is maintained in a `rachis` configuration file.
+In the context of [`rachis`](xref:rachis-news-target#term-rachis), Parsl configuration information is maintained in a `rachis` configuration file.
 `rachis` configuration files are stored on disk in [TOML](https://toml.io/en/) files.
 
 ### Default Parsl configuration

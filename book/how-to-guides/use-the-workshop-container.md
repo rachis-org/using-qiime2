@@ -9,7 +9,7 @@ Find some tips and resources for teaching workshops [here](#teach-a-workshop).
 ```
 ````
 
-Using a workshop container will enable you (or your students) to use QIIME 2, MOSHPIT, or another distribution on the command line or through Jupyter Lab in a containerized environment that should be consistent across different host operating systems (i.e., whether you're running on macOS, Linux, or Windows).
+Using a workshop container will enable you (or your students) to use [QIIME 2](https://qiime2.org), [MOSHPIT](https://moshpit.qiime2.org), or another distribution on the command line or through Jupyter Lab in a containerized environment that should be consistent across different host operating systems (i.e., whether you're running on macOS, Linux, or Windows).
 
 We recommend using either [Podman](https://podman.io) or [Docker](https://docker.com).
 Before you jump in, follow the "Get Started" (i.e., install) instructions for one or the other on the project's website, and confirm that it's working according to Podman's or Docker's instructions.
@@ -28,7 +28,7 @@ You can find a perspective on the differences between the two from the developer
 ````{margin}
 ```{admonition} Video
 :class: tip
-The first ~15 minutes of [this video](https://www.youtube.com/watch?v=-NrzA8BcQxQ) illustrate interacting with our workshop container from a 2024 QIIME 2 workshop.
+The first ~15 minutes of [this video](https://www.youtube.com/watch?v=-NrzA8BcQxQ) illustrate interacting with our workshop container from a 2024 [QIIME 2](xref:rachis-news-target#term-qiime-2) workshop.
 Some things have been improved since then - for example, you can now view [Visualizations](xref:rachis-news-target#term-visualization) by double-clicking them in Jupyter Lab file viewer - but the general idea is similar.
 
 The specific quay.io URLs referenced in the video should work, but referring to the URLs referenced below will ensure that you're using the most recent workshop containers.
@@ -80,7 +80,7 @@ podman \
 `````
 
 The above commands will require modification to replace `<distribution>` with the [distribution](xref:rachis-news-target#term-distribution) that you'd like to install, and to replace `<epoch>` with the [epoch](xref:rachis-news-target#term-epoch) that you'd like to install.
-As of the 2026.10 epoch, the distributions with workshop containers are `qiime2` (QIIME 2), `moshpit` (MOSHPIT), `tiny` (the *Tiny Distribution*), and `pathogenome`; the [rachis-library quickstart](https://library.rachis.org/quickstart) describes each of them.
+As of the 2026.10 epoch, the distributions with workshop containers are `qiime2` (QIIME 2), `moshpit` ([MOSHPIT](xref:rachis-news-target#term-moshpit)), `tiny` (the *Tiny Distribution*), and `pathogenome`; the [rachis-library quickstart](https://library.rachis.org/quickstart) describes each of them.
 For example, if you'd like to install the MOSHPIT distribution (`moshpit`) from the 2026.10 epoch, your quay.io URL would look like:
 
 ```
@@ -90,7 +90,7 @@ quay.io/qiime2/moshpit-workshop:2026.10
 You can browse our container collection on quay.io at https://quay.io/organization/qiime2.
 
 ```{tip}
-If you're teaching a workshop on QIIME 2, MOSHPIT, or `rachis` and want to provide specific instructions to your students on how to download a container without requiring them to adapt commands (e.g., replace `<distribution>` with `moshpit`), you can feel free to download and modify the contents of this file.
+If you're teaching a workshop on QIIME 2, MOSHPIT, or [`rachis`](https://rachis.org) and want to provide specific instructions to your students on how to download a container without requiring them to adapt commands (e.g., replace `<distribution>` with `moshpit`), you can feel free to download and modify the contents of this file.
 You can download the Markdown source (`.md` file) for this page above (click the ⬇ button toward the top of the page).
 ```
 
@@ -191,7 +191,7 @@ Keep your work in the `data` folder, which is your data storage volume: everythi
 In the Jupyter Lab window, click the *Terminal* button toward the bottom right.
 (Look for a black box with a `$` symbol in it.)
 
-You'll then have command line access to the `rachis` distribution that you installed.
+You'll then have command line access to the [`rachis`](xref:rachis-news-target#term-rachis) distribution that you installed.
 
 ````{margin}
 ```{include} ../_snippets/rachis-command-tip.md
@@ -210,7 +210,7 @@ Then, run the following command:
 rachis info
 ```
 
-This provides information on your environment, including the versions of [`rachis`](xref:rachis-news-target#term-rachis), Python, and the installed plugins.
+This provides information on your environment, including the versions of `rachis`, Python, and the installed [plugins](xref:rachis-news-target#term-plugin).
 
 ```{figure} ../_static/workshop-qiime-info.png
 :label: fig-workshop-qiime-info
@@ -221,7 +221,7 @@ If your terminal shows output like this, your container is working.
 Source: https://doi.org/10.5281/zenodo.23237291.
 ```
 
-To start getting a feel for what you can do with your deployment, run:
+To start getting a feel for what you can do with your [deployment](xref:rachis-news-target#term-deployment), run:
 
 ```shell
 rachis --help

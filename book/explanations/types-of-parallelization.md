@@ -3,7 +3,7 @@
 
 ## Parallel Pipeline execution
 
-[`rachis`](xref:rachis-news-target#term-rachis)'s formal parallel computing support uses [Parsl](https://parsl.readthedocs.io/en/stable/1-parsl-introduction.html>), and enables parallel execution of `rachis` [Pipeline](xref:rachis-news-target#term-pipeline) actions.
+[`rachis`](https://rachis.org)'s formal parallel computing support uses [Parsl](https://parsl.readthedocs.io/en/stable/1-parsl-introduction.html>), and enables parallel execution of [`rachis`](xref:rachis-news-target#term-rachis) [Pipeline](xref:rachis-news-target#term-pipeline) [actions](xref:rachis-news-target#term-action).
 All `rachis` `Pipelines` will have parallel computing options, notably the `--parallel` parameter in [rachis-cli](xref:rachis-news-target#term-rachis-cli), though whether those actually induce parallel computing is up to the implementation of the `Pipeline`.
 Actions using this formal parallel computing support can make use of high-performance computing hardware that doesn't necessarily have shared memory.
 

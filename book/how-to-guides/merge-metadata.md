@@ -1,8 +1,8 @@
 (metadata-merge)=
 # How to merge metadata
 
-Metadata can come from many different sources, and some [`rachis`](xref:rachis-news-target#term-rachis) artifacts also [look and behave a lot like metadata](#view-artifacts-as-metadata).
-`rachis` therefore has a few different ways to handle metadata merging.
+[Metadata](xref:rachis-news-target#term-metadata) can come from many different sources, and some [`rachis`](https://rachis.org) [artifacts](xref:rachis-news-target#term-artifact) also [look and behave a lot like metadata](#view-artifacts-as-metadata).
+[`rachis`](xref:rachis-news-target#term-rachis) therefore has a few different ways to handle metadata merging.
 
 ## Implicit merging
 
@@ -35,7 +35,7 @@ See [](#merge-metadata-conflict) for more discussion of this topic.
 
 To explicitly merge more than two metadata objects, run this command multiple times, iteratively, using the output of the previous run as one of the metadata inputs.
 
-The output of `rachis metadata merge` is an `ImmutableMetadata` artifact (because `rachis` methods only ever produce artifacts).
+The output of `rachis metadata merge` is an `ImmutableMetadata` artifact (because `rachis` [methods](xref:rachis-news-target#term-method) only ever produce artifacts).
 This artifact can be used anywhere that a metadata file can be used, or it can be exported to a metadata `.tsv` file in the typical format.
 
 ## Merging Artifacts with Metadata

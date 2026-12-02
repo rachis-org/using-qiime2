@@ -1,9 +1,9 @@
 (tutorial-setup)=
 # Getting started
 
-The tutorials in *Using `rachis`* provide basic information on how to use [`rachis`](xref:rachis-news-target#term-rachis) ([formerly known as the QIIME 2 Framework](xref:rachis-news-target#q2f-transition)), [rachis-cli](xref:rachis-news-target#term-rachis-cli) (i.e., the official `rachis` command line interface), and the Python 3 API.
+The tutorials in *Using `rachis`* provide basic information on how to use [`rachis`](https://rachis.org) ([formerly known as the QIIME 2 Framework](xref:rachis-news-target#q2f-transition)), [rachis-cli](xref:rachis-news-target#term-rachis-cli) (i.e., the official [`rachis`](xref:rachis-news-target#term-rachis) command line [interface](xref:rachis-news-target#term-interface)), and the [Python 3 API](xref:rachis-news-target#term-python-3-api).
 The tutorials make use of the *Tiny Distribution*, and the example plugin `q2-dwq2`.
-This deployment allows for in-depth learning of how `rachis` itself works, and the information you learn here will be relevant across all distributions, including [QIIME 2](https://docs.qiime2.org), [MOSHPIT](https://moshpit.qiime2.org), and [stand-alone plugins](xref:rachis-news-target#term-stand-alone-plugin) such as [`genome-sampler`](https://genome-sampler.readthedocs.io/en/stable/).
+This [deployment](xref:rachis-news-target#term-deployment) allows for in-depth learning of how `rachis` itself works, and the information you learn here will be relevant across all distributions, including [QIIME 2](https://docs.qiime2.org), [MOSHPIT](https://moshpit.qiime2.org), and [stand-alone plugins](xref:rachis-news-target#term-stand-alone-plugin) such as [`genome-sampler`](https://genome-sampler.readthedocs.io/en/stable/).
 When you're ready to perform your own data analysis you'll transition to domain-specific plugins or distributions and their documentation.
 
 Before attempting to run the *Using `rachis`* tutorials, configure your learning environment following the steps here.
@@ -51,7 +51,7 @@ To add some bioinformatics functionality, we'll next add the example plugin [`q2
 ## Install q2-dwq2
 
 All domain-specific functionality comes in the form of plugins.
-Sometimes you'll install these directly, and sometimes you'll install distributions like QIIME 2 or MOSHPIT which are bundles of plugins intended to be used together.
+Sometimes you'll install these directly, and sometimes you'll install distributions like [QIIME 2](xref:rachis-news-target#term-qiime-2) or [MOSHPIT](xref:rachis-news-target#term-moshpit) which are bundles of plugins intended to be used together.
 In this case, we're going to install one specific plugin.
 Run the following command from your `using-qiime2` conda environment (i.e., after having run `conda activate using-qiime2`).
 

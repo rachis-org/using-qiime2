@@ -1,15 +1,15 @@
 (metadata-formatting-reference)=
 # Metadata file format
 
-[`rachis`](xref:rachis-news-target#term-rachis) metadata is most commonly[^metadata-tsv-exception] stored in a [TSV (i.e. tab-separated values)](https://en.wikipedia.org/wiki/Tab-separated_values) file.
-These files typically have a `.tsv` or `.txt` file extension, though it doesn't matter to `rachis` what file extension is used.
+[`rachis`](https://rachis.org) metadata is most commonly[^metadata-tsv-exception] stored in a [TSV (i.e. tab-separated values)](https://en.wikipedia.org/wiki/Tab-separated_values) file.
+These files typically have a `.tsv` or `.txt` file extension, though it doesn't matter to [`rachis`](xref:rachis-news-target#term-rachis) what file extension is used.
 TSV files are simple text files used to store tabular data, and the format is supported by many types of software.
 TSV files can be imported to, edited in, and exported from most spreadsheet programs and databases.
 Thus it's usually straightforward to manipulate `rachis` metadata using the software of your choosing.
 If in doubt, we recommend using a spreadsheet program such as Google Sheets to edit and export your metadata files.
 
 Because metadata files contain tabular data, we describe their formatting in terms of **rows** and **columns**.
-The commonality across `rachis` metadata files is that the first [non-comment, non-empty](#comments-and-empty-rows) row of the file defines the column headers, and the first column contains a unique identifier for each metadata entry.
+The commonality across `rachis` metadata files is that the first [non-comment, non-empty](#comments-and-empty-rows) row of the file defines the column headers, and the first column contains a unique [identifier](xref:rachis-news-target#term-identifier) for each metadata entry.
 The following sections describe the formatting requirements for `rachis` metadata files.
 
 There is no universal standard for TSV files.
@@ -138,7 +138,7 @@ This rule is applied before any other rules described in this section.
 ## Recommendations for identifiers
 
 Our goal with `rachis` is to support arbitrary Unicode characters in all cells of metadata files.
-However, given that `rachis` plugins and interfaces can be developed by anyone, we can't make a guarantee that arbitrary Unicode characters will work with all plugins and interfaces.
+However, given that `rachis` [plugins](xref:rachis-news-target#term-plugin) and [interfaces](xref:rachis-news-target#term-interface) can be developed by anyone, we can't make a guarantee that arbitrary Unicode characters will work with all plugins and interfaces.
 We can therefore make recommendations to users about characters that should be safe to use in identifiers, and [we are preparing resources for plugin and interface developers](https://github.com/rachis-org/developing-with-qiime2/issues/127) to help them make their software as robust as possible.
 
 Sample and feature identifiers with problematic characters tend to cause the most issues for our users.
@@ -257,6 +257,6 @@ These trailing cells/columns may be jagged (or not); they will be ignored either
 If a row doesn't contain as many fields as declared by the header, empty cells will be padded to match the header length (again, this is mainly for interoperability with exported spreadsheets).
 
 
-[^metadata-tsv-exception]: In addition to TSV files, some `rachis` Artifacts (i.e. `.qza` files) can also be used as metadata.
+[^metadata-tsv-exception]: In addition to TSV files, some `rachis` [Artifacts](xref:rachis-news-target#term-artifact) (i.e. `.qza` files) can also be used as metadata.
  See [](#view-artifacts-as-metadata) for details.
 [^36-characters]: The length recommended here (36 characters or less) is designed to be as short as possible while still supporting version 4 UUIDs formatted with dashes.
