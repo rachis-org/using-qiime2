@@ -1,7 +1,7 @@
 (cache-structure)=
 # Structure of an Artifact Cache
 
-The format used to represent an Artifact Cache on disk is versioned, and changes may be made over time.
+The format used to represent an [Artifact Cache](xref:rachis-news-target#term-artifact-cache) on disk is versioned, and changes may be made over time.
 Each of the sections below presents information on a specific version of the Artifact Cache format.
 As of this writing (16 January 2024), there is only one version.
 
