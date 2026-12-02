@@ -30,13 +30,13 @@ max_threads = ...
 [[parsl.executors]]
 class = "HighThroughputExecutor"
 label = "default"
-max_workers = ...
+max_workers_per_node = ...
 
 [parsl.executors.provider]
 class = "LocalProvider"
 ```
 
-When this file is written to disk, the `max_threads` and `max_workers` values (represented above by `...`) are computed by QIIME 2 as one less than the CPU count on the computer where it is running (`max(psutil.cpu_count() - 1, 1)`).
+When this file is written to disk, the `max_threads` and `max_workers_per_node` values (represented above by `...`) are computed by QIIME 2 as one less than the CPU count on the computer where it is running (`max(psutil.cpu_count() - 1, 1)`).
 
 This configuration defines two `Executors`.
 
@@ -61,7 +61,7 @@ config = parsl.Config(
         ),
         HighThroughputExecutor(
             label='default',
-            max_workers=..., # will be an integer value
+            max_workers_per_node=..., # will be an integer value
             provider=LocalProvider()
         )
     ],
@@ -106,7 +106,7 @@ Parsl's `ThreadPoolExecutor` runs on a single node, so we provide a second execu
 [[parsl.executors]]
 class = "HighThroughputExecutor"
 label = "default"
-max_workers = 7
+max_workers_per_node = 7
 
 [parsl.executors.provider]
 class = "LocalProvider"
@@ -205,7 +205,7 @@ This is what a QIIME 2 config for running on Slurm looks like at a high level.
 [[parsl.executors]]
 class = "HighThroughputExecutor"
 label = "default"
-max_workers = ...
+max_workers_per_node = ...
 
 [parsl.executors.provider]
 class = "SlurmProvider"
