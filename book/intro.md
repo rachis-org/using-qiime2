@@ -12,8 +12,17 @@ As the ecosystem of [distributions](xref:rachis-news-target#term-distribution) a
 :::{div}
 :class: col-gutter-right
 
-```{image} _static/rachis-stamp-adaptive.svg
+% One stamp per site theme, swapped by the theme's own classes as the header logo is.
+% The adaptive SVG followed the operating system's color scheme, not the site's toggle.
+
+```{image} _static/rachis-stamp-lightmode.svg
 :height: 175px
+:class: dark:hidden
+```
+
+```{image} _static/rachis-stamp-darkmode.svg
+:height: 175px
+:class: hidden dark:block
 ```
 :::
 

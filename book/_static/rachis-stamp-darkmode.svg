@@ -10,7 +10,7 @@
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg" id="logo-rachis-stamp-adaptive">
+   xmlns:svg="http://www.w3.org/2000/svg" id="logo-rachis-stamp-darkmode">
   <defs
      id="defs4" />
   <sodipodi:namedview
@@ -76,15 +76,7 @@
        style="fill:none;fill-opacity:1;stroke:#1a414c;stroke-opacity:1" />
   </g>
 <style>
-#logo-rachis-stamp-adaptive path { fill: none !important; }
-#logo-rachis-stamp-adaptive ellipse { fill: none !important; stroke: #1a414c !important; }
-@media (prefers-color-scheme: dark) {
-#logo-rachis-stamp-adaptive path { fill: none !important; }
-#logo-rachis-stamp-adaptive ellipse { fill: none !important; stroke: #ffffff !important; }
-}
-#logo-rachis-stamp-adaptive[data-theme="light"] path { fill: none !important; }
-#logo-rachis-stamp-adaptive[data-theme="light"] ellipse { fill: none !important; stroke: #1a414c !important; }
-#logo-rachis-stamp-adaptive[data-theme="dark"] path { fill: none !important; }
-#logo-rachis-stamp-adaptive[data-theme="dark"] ellipse { fill: none !important; stroke: #ffffff !important; }
+#logo-rachis-stamp-darkmode path { fill: none !important; }
+#logo-rachis-stamp-darkmode ellipse { fill: none !important; stroke: #ffffff !important; }
 </style>
 </svg>
