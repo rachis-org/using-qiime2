@@ -26,6 +26,9 @@ Next, build the book:
 make html
 ```
 
+`make html` ends by running `add_plausible.py` on the build output: it adds the snippet for the Plausible site `use.qiime2.org` at https://stats.rachis.org to every page, because the book theme's `analytics_plausible` option can't add the inline `plausible.init()` call that the tracker needs.
+The tracker ignores visits from `localhost`, so local builds record nothing; remove the script and its line in the `Makefile` once the theme can add the snippet itself.
+
 ### Serve the book locally
 
 Finally, run the following to serve the built documentation locally:
