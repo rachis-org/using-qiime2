@@ -10,6 +10,7 @@ lint:
 
 html:
 	cd book && jupyter book build --html
+	python add_plausible.py book/_build/html
 
 clean:
 	cd book && jupyter book clean
