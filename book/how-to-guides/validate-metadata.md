@@ -6,7 +6,10 @@ If the file doesn't follow the [metadata file format](#metadata-formatting-refer
 An example, if you had a duplicated sample identifier, might be: `Metadata IDs must be unique. The following IDs are duplicated: '8092ad80'`.
 The error reports the first problem found, so after fixing it, load the file again to check for others.
 
-% CLAUDE: add our admonition about the rachis command to the margin here, since this is a page readers might frequently land on who are not familiar with rachis.
+````{margin}
+```{include} ../_snippets/rachis-command-tip.md
+```
+````
 
 To explicitly check a file before you use it in an analysis, you can run `rachis tools inspect-metadata`.
 As an example, download the [sample metadata](xref:rachis-news-target#term-sample-metadata) of the gut-to-soil study ([Meilander et al.](https://doi.org/10.1093/ismeco/ycaf089)) from its Zenodo record and inspect it:
