@@ -3,7 +3,7 @@
 
 [`rachis`](https://rachis.org) (and therefore the tools that build on it, like [QIIME 2](https://qiime2.org) and [MOSHPIT](https://moshpit.qiime2.org)) validates a [metadata](xref:rachis-news-target#term-metadata) file every time it loads one, for example when you pass it to an [action](xref:rachis-news-target#term-action).
 If the file doesn't follow the [metadata file format](#metadata-formatting-reference), loading fails and an error that describes the problem is printed to the display.
-An example, if you had a duplicated sample identifier, might be: `Metadata IDs must be unique. The following IDs are duplicated: '8092ad80'`.
+An example, if you had a duplicated [sample identifier](xref:rachis-news-target#term-sample-identifier), might be: `Metadata IDs must be unique. The following IDs are duplicated: '8092ad80'`.
 The error reports the first problem found, so after fixing it, load the file again to check for others.
 
 ````{margin}
