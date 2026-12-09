@@ -1,11 +1,14 @@
 (metadata-validation)=
 # How to validate metadata
 
-[`rachis`](https://rachis.org) validates a [metadata](xref:rachis-news-target#term-metadata) file every time it loads one, for example when you pass it to an [action](xref:rachis-news-target#term-action).
-If the file doesn't follow the [metadata file format](#metadata-formatting-reference), loading stops with an error that describes the problem, such as `Metadata IDs must be unique. The following IDs are duplicated: '8092ad80'`.
+[`rachis`](https://rachis.org) (and therefore the tools that build on it, like [QIIME 2](https://qiime2.org) and [MOSHPIT](https://moshpit.qiime2.org)) validates a [metadata](xref:rachis-news-target#term-metadata) file every time it loads one, for example when you pass it to an [action](xref:rachis-news-target#term-action).
+If the file doesn't follow the [metadata file format](#metadata-formatting-reference), loading fails and an error that describes the problem is printed to the display.
+An example, if you had a duplicated sample identifier, might be: `Metadata IDs must be unique. The following IDs are duplicated: '8092ad80'`.
 The error reports the first problem found, so after fixing it, load the file again to check for others.
 
-To check a file before you use it in an analysis, load it with `rachis tools inspect-metadata`.
+% CLAUDE: add our admonition about the rachis command to the margin here, since this is a page readers might frequently land on who are not familiar with rachis.
+
+To explicitly check a file before you use it in an analysis, you can run `rachis tools inspect-metadata`.
 As an example, download the [sample metadata](xref:rachis-news-target#term-sample-metadata) of the gut-to-soil study ([Meilander et al.](https://doi.org/10.1093/ismeco/ycaf089)) from its Zenodo record and inspect it:
 
 ```shell
