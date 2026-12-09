@@ -56,8 +56,8 @@ The list of these is growing, but some current (as of 28 February 2025) examples
 ### Dataset-specific documentation
 
 We expect to increasingly have documentation that is focused on analysis of specific interesting data sets.
-Good examples are the new [gut-to-soil tutorial](https://gut-to-soil-tutorial.readthedocs.io/en/latest/) and the classic [Moving Pictures tutorial](https://moving-pictures-tutorial.readthedocs.io/en/latest/).
-These will sometimes cross distributions and stand-alone plugins, for example integrating tools from *QIIME 2* and *MOSHPIT* , and perhaps even [metabolomics plugins](https://doi.org/10.1038/s41596-024-01046-3), to illustrate microbiome multi-omics analysis workflows.
+Good examples are the new [gut-to-soil tutorial](https://gut-to-soil-tutorial.readthedocs.io/en/latest/gut-to-soil-16s-tutorial/) and the [Cancer Intervention Tutorial](https://cancer-intervention-tutorial.readthedocs.io/en/stable/cancer-intervention-tutorial/).
+These are both expected to expand to illustrate integrated microbiome multi-omics analysis and will therefore cross distributions and stand-alone plugins, for example integrating tools from *QIIME 2* and *MOSHPIT*, and perhaps even [metabolomics plugins](https://doi.org/10.1038/s41596-024-01046-3), to illustrate microbiome multi-omics analysis workflows.
 
 ### `rachis` documentation 💃🏻
 
