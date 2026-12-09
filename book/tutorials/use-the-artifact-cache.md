@@ -1,11 +1,11 @@
 (artifact-cache-tutorial)=
 # Using an Artifact Cache
 
-An artifact cache allows users to have finer control over where and how QIIME 2 [Results](xref:rachis-news-target#term-result) are stored on disk.
+An [artifact cache](xref:rachis-news-target#term-artifact-cache) allows users to have finer control over where and how [`rachis`](https://rachis.org) [Results](xref:rachis-news-target#term-result) are stored on disk.
 
 Artifact caches serve two primary purposes:
-1. Providing the user with control over where QIIME 2 stores its working (temporary) files.
-2. Avoiding the overhead of unzipping QIIME 2 `Results` every time they're used.
+1. Providing the user with control over where [`rachis`](xref:rachis-news-target#term-rachis) stores its working (temporary) files.
+2. Avoiding the overhead of unzipping `rachis` `Results` every time they're used.
 
 Users can create and interact with artifact caches via both the Python API and the CLI.
 This tutorial will provide instructions for both.
@@ -16,13 +16,13 @@ After an artifact cache is created, it can be used to store `Results` as unzippe
 
 ```{warning}
 Users should **not** edit or otherwise write to the cache directory directly.
-The directory should only be modified via the provided QIIME 2 APIs.
+The directory should only be modified via the provided `rachis` APIs.
 The only exception is if you'd like to delete a cache, in which case you can just remove the top-level directory.
 ```
 
 ## A use case for the artifact cache
 
-Consider a use case where you have a very large artifact, say an 80 gigabyte reference sequence database, and you are regularly using this database as an input to QIIME 2 [Actions](xref:rachis-news-target#term-action) on a cluster.
+Consider a use case where you have a very large artifact, say an 80 gigabyte reference sequence database, and you are regularly using this database as an input to `rachis` [Actions](xref:rachis-news-target#term-action) on a cluster.
 It would be ideal to avoid constantly unzipping this large database into and out of a `.qza` file.
 It may also be ideal to store this artifact in a location that all users and all worker nodes on the cluster have access to, to avoid multiple copies of this file being stored on the system (e.g., under different users' home directories).
 
@@ -37,10 +37,10 @@ As long as the cache is stored in a location that all worker nodes can access, i
 The following steps will illustrate how to create a new cache, add an artifact to it, use an artifact from it, and more.
 Note that the steps in the tutorial may require that some or all of the preceding steps have been run.
 
-First, have QIIME 2 generate some data that we can use.
+First, have `rachis` generate some data that we can use.
 
 ```python
-qiime dwq2 search-and-summarize --example-data ss-usage
+rachis dwq2 search-and-summarize --example-data ss-usage
 ```
 
 Then, change to the directory containing the data.
@@ -57,7 +57,7 @@ Now, let's create a new artifact cache in the current working directory:
 
 ````{tab-item} Command line interface
 ```shell
-qiime tools cache-create --cache my-cache
+rachis tools cache-create --cache my-cache
 ```
 ````
 
@@ -88,7 +88,7 @@ This will store an artifact in the specified cache (`my-cache`) with the specifi
 
 ````{tab-item} Command line interface
 ```shell
-qiime tools cache-store \
+rachis tools cache-store \
    --cache my-cache \
    --artifact-path ./reference-seqs.qza \
    --key my-reference
@@ -118,12 +118,12 @@ You can confirm that the Artifact was added to the cache as follows.
 `````{tab-set}
 ````{tab-item} Command line interface
 ```shell
-qiime tools cache-status --cache my-cache
+rachis tools cache-status --cache my-cache
 ```
 ````
 
 ````{tab-item} Python 3 API
-The `cache-status` command in q2cli (i.e., the command line interface equivalent of this command) is currently the easiest way to get information about what's in a cache.
+The `cache-status` command in [rachis-cli](xref:rachis-news-target#term-rachis-cli) (i.e., the command line interface equivalent of this command) is currently the easiest way to get information about what's in a cache.
 You can access similar information through the Cache API.
 ```python
 cache.get_keys()
@@ -138,7 +138,7 @@ Now, you can reference the artifact from the cache when calling Actions.
 Artifacts in a cache are referenced as `path-to-cache:key`.
 So, as long as you're working in the same directory as where your cache is stored, the following command should run.
 
-You can also use your cache to store all temporary files created by your QIIME 2 action.
+You can also use your cache to store all temporary files created by your `rachis` action.
 This is done using the `--use-cache` parameter on the cli and by withing in your `Cache` object as a context manager in the Python API.
 It is not mandatory to do this; however, it is recommended to do this any time you are loading data from or saving data to a cache.
 If you are loading data from/saving data to multiple caches in one action, prefer using the one that has the larger amount of data moving into/out of it.
@@ -150,7 +150,7 @@ If you want it to go faster, you can run it in [parallel](#parallel-tutorial).)
 `````{tab-set}
 ````{tab-item} Command line interface
 ```shell
-qiime dwq2 search-and-summarize \
+rachis dwq2 search-and-summarize \
     --i-query-seqs query-seqs.qza \
     --i-reference-seqs my-cache:my-reference \
     --m-reference-metadata-file reference-metadata.tsv \
@@ -181,14 +181,14 @@ with cache:
 
 ``````{admonition} Outputting Results directly to a cache
 :class: tip, dropdown
-It's also possible to write outputs from QIIME 2 Actions to a cache.
+It's also possible to write outputs from `rachis` Actions to a cache.
 To do that, you'd reference the cache and key in the same way as for an input.
 In this example, the `hits` output artifact is being written to the cache.
 
 `````{tab-set}
 ````{tab-item} Command line interface
 ```shell
-qiime dwq2 search-and-summarize \
+rachis dwq2 search-and-summarize \
     --i-query-seqs query-seqs.qza \
     --i-reference-seqs my-cache:my-reference \
     --m-reference-metadata-file reference-metadata.tsv \
@@ -219,7 +219,7 @@ We can remove our reference data.
 `````{tab-set}
 ````{tab-item} Command line interface
 ```shell
-qiime tools cache-remove \
+rachis tools cache-remove \
    --cache my-cache \
    --key my-reference
 ```
@@ -242,7 +242,7 @@ You can learn about these as follows.
 `````{tab-set}
 ````{tab-item} Command line interface
 ```shell
-qiime tools --help
+rachis tools --help
 ```
 See the tools that begin with `cache-`.
 ````

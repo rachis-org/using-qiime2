@@ -1,7 +1,7 @@
-# Using QIIME 2 source 📖
+# Using `rachis` source 📖
 
-This repository contains the source for *Using QIIME 2*.
-If you want to read *Using QIIME 2*, you can find it at https://use.qiime2.org.
+This repository contains the source for *Using `rachis`*.
+If you want to read *Using `rachis`*, you can find it at https://use.rachis.org.
 
 ## Development instructions
 

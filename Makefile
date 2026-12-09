@@ -9,7 +9,7 @@ lint:
 	  --verbose
 
 html:
-	cd book && Q2DOC_BASE_COMMAND='qiime' jupyter book build --html
+	cd book && jupyter book build --html
 	python add_plausible.py book/_build/html
 
 clean:

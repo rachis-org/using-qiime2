@@ -1,7 +1,7 @@
 (cache-structure)=
 # Structure of an Artifact Cache
 
-The format used to represent an Artifact Cache on disk is versioned, and changes may be made over time.
+The format used to represent an [Artifact Cache](xref:rachis-news-target#term-artifact-cache) on disk is versioned, and changes may be made over time.
 Each of the sections below presents information on a specific version of the Artifact Cache format.
 As of this writing (16 January 2024), there is only one version.
 
@@ -40,4 +40,4 @@ Each pool contains symlinks to all of the data it contains.
 Each pool contains symlinks to each element in the data directory the process that created the pool has used in some way (created, loaded, etc.).
 These symlinks are ephemeral and have lifetimes <= the lifetime of the process that created them.
 More permanent storage is done using keys.
-- `VERSION`: This file contains some information QIIME 2 uses to determine what version of QIIME 2 was used to create the cache and what version of cache it is (if we make breaking changes in the future this version number will allow for backwards compatibility).
+- `VERSION`: This file contains some information [`rachis`](https://rachis.org) uses to determine what version of [`rachis`](xref:rachis-news-target#term-rachis) was used to create the cache and what version of cache it is (if we make [breaking changes](xref:rachis-news-target#term-breaking-change) in the future this version number will allow for backwards compatibility).

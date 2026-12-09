@@ -1,16 +1,16 @@
 version: 1
 project:
-  title: Using QIIME 2
+  title: Using rachis
   copyright: '2025'
   exclude:
     - _build
     - Thumbs.db
     - .DS_Store
     - '**.ipynb_checkpoints'
-  github: caporaso-lab/using-qiime2
+  github: rachis-org/using-qiime2
   references:
     rachis-news-target: https://news.rachis.org/en/latest/
-    rachis-library-target: https://library.qiime2.org
+    rachis-library-target: https://library.rachis.org
   exports:
     - format: pdf
       template: plain_latex_book
@@ -22,6 +22,7 @@ project:
         - file: tutorials/intro.md
         - file: tutorials/parallel-pipeline.md
         - file: tutorials/use-the-artifact-cache.md
+        - file: tutorials/python-3-api.md
     - title: How-tos
       children:
         - file: how-to-guides/merge-metadata.md
@@ -30,7 +31,6 @@ project:
         - file: how-to-guides/view-visualizations.md
         - file: how-to-guides/pipeline-resumption.md
         - file: how-to-guides/use-the-workshop-container.md
-        - file: how-to-guides/use-the-galaxy-container.md
         - file: how-to-guides/get-involved.md
         - file: how-to-guides/sign-and-verify-artifacts.md
     - title: Explanations
@@ -50,6 +50,6 @@ site:
   options:
     folders: true
     favicon: _static/favicon.ico
-    logo: _static/dwq2-light.png
-    logo_dark: _static/dwq2-dark.png
+    logo: _static/rachis-logo-lightmode.png
+    logo_dark: _static/rachis-logo-darkmode.png
     pretty_urls: false
