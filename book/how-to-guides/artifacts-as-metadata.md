@@ -1,7 +1,7 @@
 (view-artifacts-as-metadata)=
 # How to use Artifacts as Metadata
 
-In addition to TSV metadata files, QIIME 2 also supports viewing some kinds of artifacts as metadata.
+In addition to TSV [metadata](xref:rachis-news-target#term-metadata) files, [`rachis`](https://rachis.org) also supports viewing some kinds of [artifacts](xref:rachis-news-target#term-artifact) as metadata.
 An example of this is artifacts of type `SampleData[AlphaDiversity]`.
 
 To get started with understanding artifacts as metadata, first download an example artifact:
@@ -15,7 +15,7 @@ curl -sL \
 To view this artifact as metadata, simply pass it in to any method or visualizer that expects to see metadata (e.g. `metadata tabulate` or `emperor plot`):
 
 ```shell
-qiime metadata tabulate \
+rachis metadata tabulate \
     --m-input-file faith_pd_vector.qza \
     --o-visualization tabulated-faith-pd-metadata.qzv
 ```
